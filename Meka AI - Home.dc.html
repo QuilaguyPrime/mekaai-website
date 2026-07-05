@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Meka AI — AI that runs your most critical processes</title>
+  <meta name="description" content="Meka AI builds automations and autonomous AI agents that cut costs and remove bottlenecks inside your core operations — in weeks, not quarters.">
+  <meta property="og:title" content="Meka AI — AI that runs your most critical processes">
+  <meta property="og:description" content="Meka AI builds automations and autonomous AI agents that cut costs and remove bottlenecks inside your core operations — in weeks, not quarters.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/meka-ai-simbolo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #0A0A0B; }
+    body { font-family: 'Space Grotesk', 'Helvetica Neue', sans-serif; }
+    ::selection { background: rgba(139,92,246,.35); }
+    @keyframes heroGlow { 0%,100% { opacity: .85; transform: translate3d(0,0,0) scale(1); } 50% { opacity: 1; transform: translate3d(0,-2%,0) scale(1.04); } }
+    @keyframes mkSpin { to { transform: rotate(360deg); } }
+    @keyframes mkMarquee { to { transform: translateX(-50%); } }
+    @keyframes mkPulse { 0%,100% { box-shadow: 0 8px 32px rgba(139,92,246,.30); } 50% { box-shadow: 0 10px 48px rgba(139,92,246,.55); } }
+    @keyframes mkBlob { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(6%,-8%) scale(1.15); } }
+    body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999; opacity: .03; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E"); }
+
+    /* responsive overrides (inline-style attribute matching) */
+    @media (max-width: 980px) {
+      [style*="grid-template-columns: repeat(4, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: repeat(5, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"] { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 860px) {
+      [style*="grid-template-columns: 1.15fr 1fr"], [style*="grid-template-columns: 1.1fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.2fr"], [style*="grid-template-columns: 1.25fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.3fr"] { grid-template-columns: 1fr !important; }
+      [data-nav-links] { display: none !important; }
+    }
+    @media (max-width: 640px) {
+      [style*="grid-template-columns: repeat(3, 1fr)"], [style*="grid-template-columns: repeat(2, 1fr)"],
+      [style*="grid-template-columns: repeat(4, 1fr)"], [style*="grid-template-columns: repeat(5, 1fr)"],
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"], [style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: 1fr !important; }
+      [style*="padding: 72px 48px"], [style*="padding: 80px 48px"] { padding-left: 24px !important; padding-right: 24px !important; }
+      [style*="padding: 56px 48px"], [style*="padding: 40px"] { padding-left: 24px !important; padding-right: 24px !important; }
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #8B5CF6; outline-offset: 2px; border-radius: 4px; }
+    @keyframes mkPageIn { from { opacity: 0; } to { opacity: 1; } }
+    body { animation: mkPageIn .45s ease; }
+    [data-burger] { display: none; }
+    @media (max-width: 860px) {
+      [data-burger] { display: flex !important; }
+      [data-hide-mobile] { display: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meka AI","description":"Enterprise AI automation agency — automations and autonomous agents with measurable ROI.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"CO"},"knowsLanguage":["en","es"]}</script>
+</helmet>
+
+<div style="background: #0A0A0B; color: #F5F5F7; min-height: 100vh; overflow-x: clip;" data-screen-label="Home">
+
+  <!-- ============ NAV ============ -->
+  <nav style="position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: rgba(10,10,11,.72); border-bottom: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+      <a href="Meka AI - Home.dc.html" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="145" height="37" style="display: block; height: 34px; width: auto;">
+      </a>
+      <div data-nav-links style="display: flex; align-items: center; gap: 28px; font-size: 14.5px; font-weight: 500;">
+        <a href="#services" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navServices }}</a>
+        <a href="Meka AI - Work.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navWork }}</a>
+        <a href="#process" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navProcess }}</a>
+        <a href="Meka AI - About.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navAbout }}</a>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+      </div>
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <button data-burger onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="align-items: center; justify-content: center; flex-direction: column; gap: 5px; width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(245,245,247,.14); background: transparent; cursor: pointer;">
+          <span style="display: block; width: 18px; height: 2px; border-radius: 2px; background: #F5F5F7;"></span>
+          <span style="display: block; width: 18px; height: 2px; border-radius: 2px; background: #F5F5F7;"></span>
+          <span style="display: block; width: 18px; height: 2px; border-radius: 2px; background: #F5F5F7;"></span>
+        </button>
+        <div style="display: flex; align-items: center; height: 34px; border-radius: 999px; border: 1px solid rgba(245,245,247,.14); padding: 3px; gap: 2px;">
+          <button onClick="{{ setEn }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ enBg }}; color: {{ enColor }};">EN</button>
+          <button onClick="{{ setEs }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ esBg }}; color: {{ esColor }};">ES</button>
+        </div>
+        <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 10px; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; letter-spacing: .01em; white-space: nowrap;" style-hover="filter: brightness(1.12);">{{ t.bookCall }}</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position: fixed; inset: 0; z-index: 90; background: rgba(10,10,11,.97); backdrop-filter: blur(12px); display: flex; flex-direction: column; padding: 24px 28px;">
+      <div style="display: flex; align-items: center; justify-content: space-between;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="132" height="34" style="display: block; height: 32px; width: auto;">
+        <button onClick="{{ closeMenu }}" aria-label="Close menu" style="width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(245,245,247,.18); background: transparent; color: #F5F5F7; font-size: 20px; cursor: pointer;">✕</button>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px; margin-top: 48px;">
+        <a href="#services" onClick="{{ closeMenu }}" style="padding: 14px 4px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #F5F5F7; text-decoration: none; border-bottom: 1px solid rgba(245,245,247,.08);">{{ t.navServices }}</a>
+        <a href="Meka AI - Work.dc.html" style="padding: 14px 4px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #F5F5F7; text-decoration: none; border-bottom: 1px solid rgba(245,245,247,.08);">{{ t.navWork }}</a>
+        <a href="#process" onClick="{{ closeMenu }}" style="padding: 14px 4px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #F5F5F7; text-decoration: none; border-bottom: 1px solid rgba(245,245,247,.08);">{{ t.navProcess }}</a>
+        <a href="Meka AI - About.dc.html" style="padding: 14px 4px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #F5F5F7; text-decoration: none; border-bottom: 1px solid rgba(245,245,247,.08);">{{ t.navAbout }}</a>
+        <a href="Meka AI - Insights.dc.html" style="padding: 14px 4px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #F5F5F7; text-decoration: none; border-bottom: 1px solid rgba(245,245,247,.08);">Insights</a>
+      </div>
+      <a href="Meka AI - Contact.dc.html" style="margin-top: auto; display: inline-flex; align-items: center; justify-content: center; height: 54px; border-radius: 12px; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); color: #fff; font-size: 16px; font-weight: 600; text-decoration: none;">{{ t.bookCall }}</a>
+    </div>
+  </sc-if>
+
+  <!-- ============ HERO ============ -->
+  <header style="position: relative; overflow: clip;">
+    <div id="hero-glow" style="position: absolute; inset: -10% -5%; pointer-events: none; animation: heroGlow 14s ease-in-out infinite; background: radial-gradient(52% 42% at 72% 18%, color-mix(in srgb, var(--a1, #8B5CF6) 20%, transparent), transparent 65%), radial-gradient(44% 38% at 22% 78%, color-mix(in srgb, var(--a2, #6366F1) 14%, transparent), transparent 62%);"></div>
+    <div style="position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(rgba(245,245,247,.028) 1px, transparent 1px), linear-gradient(90deg, rgba(245,245,247,.028) 1px, transparent 1px); background-size: 72px 72px; mask-image: radial-gradient(70% 70% at 50% 35%, #000, transparent);"></div>
+    <canvas id="hero-net" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none;"></canvas>
+    <div id="hero-copy" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 128px 32px 120px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; will-change: transform, opacity;">
+      <div data-reveal style="font-size: 13px; font-weight: 600; letter-spacing: .28em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.heroEyebrow }}</div>
+      <h1 data-reveal style="margin: 0; font-size: clamp(3rem, 6vw, 5.6rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; max-width: 15ch;">{{ t.heroT1 }}<span style="background: linear-gradient(110deg, var(--a1, #8B5CF6), var(--a2, #6366F1) 60%, #A5B4FC); -webkit-background-clip: text; background-clip: text; color: transparent;">{{ t.heroT2 }}</span></h1>
+      <p data-reveal style="margin: 0; max-width: 62ch; font-size: 18px; line-height: 1.65; color: #A1A1AA; text-wrap: pretty;">{{ t.heroSub }}</p>
+      <div data-reveal style="display: flex; gap: 14px; margin-top: 6px; flex-wrap: wrap; justify-content: center;">
+        <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 12px; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); color: #fff; font-size: 16px; font-weight: 600; text-decoration: none; animation: mkPulse 3.4s ease-in-out infinite;" style-hover="filter: brightness(1.12); transform: translateY(-1px);">{{ t.bookCall }}</a>
+        <a href="#services" style="display: inline-flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 12px; border: 1px solid rgba(245,245,247,.18); color: #F5F5F7; font-size: 16px; font-weight: 500; text-decoration: none;" style-hover="border-color: rgba(245,245,247,.4); background: rgba(245,245,247,.04);">{{ t.heroSecondary }}</a>
+      </div>
+      <div data-reveal style="font-size: 12.5px; color: #A1A1AA; letter-spacing: .16em; text-transform: uppercase; display: flex; align-items: center; gap: 14px;"><span style="width: 26px; height: 1px; background: rgba(245,245,247,.25);"></span>{{ t.heroTrust }}<span style="width: 26px; height: 1px; background: rgba(245,245,247,.25);"></span></div>
+    </div>
+  </header>
+
+  <!-- ============ OUTCOME STATS ============ -->
+  <sc-if value="{{ showMetrics }}" hint-placeholder-val="{{ true }}">
+    <section style="border-top: 1px solid rgba(245,245,247,.07); border-bottom: 1px solid rgba(245,245,247,.07); background: #111113;">
+      <div style="max-width: 1240px; margin: 0 auto; padding: 34px 32px 12px; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #71717A; text-transform: uppercase;">{{ t.marqueeLabel }}</div>
+      <div style="overflow: hidden; padding: 10px 0 34px; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);">
+        <div style="display: flex; gap: 44px; width: max-content; animation: mkMarquee 46s linear infinite;">
+          <sc-for list="{{ agentsAll }}" as="ag" hint-placeholder-count="8">
+            <div style="display: flex; align-items: center; gap: 12px; white-space: nowrap;">
+              <div style="width: 6px; height: 6px; border-radius: 50%; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1));"></div>
+              <div style="font-size: 15px; font-weight: 500; color: #A1A1AA;">{{ ag }}</div>
+            </div>
+          </sc-for>
+          <sc-for list="{{ agentsAll }}" as="ag" hint-placeholder-count="8">
+            <div style="display: flex; align-items: center; gap: 12px; white-space: nowrap;">
+              <div style="width: 6px; height: 6px; border-radius: 50%; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1));"></div>
+              <div style="font-size: 15px; font-weight: 500; color: #A1A1AA;">{{ ag }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </section>
+  </sc-if>
+
+  <!-- ============ PROBLEM ============ -->
+  <section style="background: #111113; border-top: 1px solid rgba(245,245,247,.06); border-bottom: 1px solid rgba(245,245,247,.06); margin-top: 96px;">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 72px; align-items: center;">
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div data-reveal style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--a1, #8B5CF6), var(--a2, #6366F1));"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.problemEyebrow }}</span></div>
+        <h2 data-reveal style="margin: 0; font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1.08; letter-spacing: -0.025em; font-weight: 700;">{{ t.problemTitle }}</h2>
+        <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 8px;">
+          <sc-for list="{{ pains }}" as="pain" hint-placeholder-count="3">
+            <div data-reveal style="display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 14px; background: #141417; border: 1px solid rgba(245,245,247,.06);">
+              <div style="width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); flex-shrink: 0;"></div>
+              <div style="font-size: 16px; color: #D4D4D8;">{{ pain }}</div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div data-reveal style="aspect-ratio: 16/11; border-radius: 20px; border: 1px solid rgba(245,245,247,.08); position: relative; overflow: hidden; background: radial-gradient(70% 60% at 78% 24%, color-mix(in srgb, var(--a1, #8B5CF6) 26%, transparent), transparent 65%), radial-gradient(50% 50% at 20% 85%, color-mix(in srgb, var(--a2, #6366F1) 18%, transparent), transparent 60%), #111113;">
+        <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(245,245,247,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(245,245,247,.03) 1px, transparent 1px); background-size: 40px 40px;"></div>
+        <canvas data-anim-canvas data-anim-type="problem" width="960" height="660" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" style="max-width: 1240px; margin: 0 auto; padding: 128px 32px 0;">
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 52px;">
+      <div data-reveal style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--a1, #8B5CF6), var(--a2, #6366F1));"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.servicesEyebrow }}</span></div>
+      <h2 data-reveal style="margin: 0; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700;">{{ t.servicesTitle }}</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;">
+      <sc-for list="{{ services }}" as="svc" hint-placeholder-count="4">
+        <a data-reveal href="#services" onClick="{{ svc.open }}" style="cursor: pointer; display: flex; flex-direction: column; border-radius: 20px; background: #141417; border: 1px solid rgba(245,245,247,.07); overflow: hidden; text-decoration: none; color: #F5F5F7; transition: transform .35s cubic-bezier(0.16,1,0.3,1), border-color .35s;" style-hover="transform: translateY(-4px); border-color: rgba(139,92,246,.35);">
+          <div style="aspect-ratio: 4/3; position: relative; overflow: hidden; background: {{ svc.bg }};">
+            <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(245,245,247,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(245,245,247,.025) 1px, transparent 1px); background-size: 36px 36px;"></div>
+            <canvas data-anim-canvas data-anim-type="{{ svc.anim }}" width="900" height="675" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;"></canvas>
+          </div>
+          <div style="padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 10px;">
+            <div style="font-size: 21px; font-weight: 600; letter-spacing: -0.01em;">{{ svc.title }}</div>
+            <div style="font-size: 15px; line-height: 1.55; color: #A1A1AA;">{{ svc.promise }}</div>
+            <div style="margin-top: 6px; font-size: 14px; font-weight: 600; color: var(--a1, #8B5CF6);">{{ t.explore }}</div>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS — SCROLL-PINNED STORYTELLING ============ -->
+  <section id="process" data-pin-wrap style="position: relative; height: 440vh; margin-top: 96px;">
+    <div style="position: sticky; top: 0; height: 100vh; overflow: clip; display: flex; align-items: center; background: #0A0A0B; border-top: 1px solid rgba(245,245,247,.06); border-bottom: 1px solid rgba(245,245,247,.06);">
+      <div style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(50% 60% at 75% 50%, color-mix(in srgb, var(--a1, #8B5CF6) 10%, transparent), transparent 70%);"></div>
+      <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;">
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.processEyebrow }}</div>
+          <h2 style="margin: 0; font-size: clamp(2rem, 3.2vw, 2.9rem); letter-spacing: -0.025em; font-weight: 700; max-width: 16ch;">{{ t.processTitle }}</h2>
+          <div id="pin-panels" style="position: relative; min-height: 190px; margin-top: 8px;">
+            <sc-for list="{{ stepsFull }}" as="s" hint-placeholder-count="5">
+              <div data-step-panel style="position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; opacity: 0; will-change: transform, opacity;">
+                <div style="font-size: 52px; font-weight: 700; letter-spacing: -0.03em; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); -webkit-background-clip: text; background-clip: text; color: transparent; line-height: 1;">{{ s.n }}</div>
+                <div style="font-size: 26px; font-weight: 600; letter-spacing: -0.015em;">{{ s.name }}</div>
+                <div style="font-size: 16px; line-height: 1.6; color: #A1A1AA; max-width: 42ch;">{{ s.desc }}</div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display: flex; gap: 8px; margin-top: 6px;">
+            <sc-for list="{{ stepsFull }}" as="s" hint-placeholder-count="5">
+              <div data-step-dot style="height: 3px; width: 44px; border-radius: 999px; background: rgba(245,245,247,.12); overflow: hidden;">
+                <div style="height: 100%; width: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); transform: scaleX(0); transform-origin: left;"></div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: center;">
+          <div id="pin-visual" style="position: relative; width: min(440px, 34vw); aspect-ratio: 1; will-change: transform;">
+            <div id="pin-orb" style="position: absolute; inset: 27%; border-radius: 50%; background: radial-gradient(circle at 38% 32%, color-mix(in srgb, var(--a1, #8B5CF6) 85%, #fff), var(--a2, #6366F1) 62%, #1c1533 100%); box-shadow: 0 0 90px color-mix(in srgb, var(--a1, #8B5CF6) 45%, transparent), 0 0 220px color-mix(in srgb, var(--a2, #6366F1) 25%, transparent); will-change: transform;"></div>
+            <div id="pin-ring" style="position: absolute; inset: 6%; border-radius: 50%; border: 1px solid rgba(245,245,247,.14); will-change: transform;">
+              <sc-for list="{{ stepsFull }}" as="s" hint-placeholder-count="5">
+                <div style="position: absolute; inset: 0; transform: rotate({{ s.angle }}deg);">
+                  <div data-orbit-node style="position: absolute; top: -8px; left: 50%; margin-left: -8px; width: 16px; height: 16px; border-radius: 50%; background: #141417; border: 2px solid rgba(245,245,247,.3); transition: background .4s, box-shadow .4s, border-color .4s;"></div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED CASE (sample) ============ -->
+  <sc-if value="{{ showSampleCase }}" hint-placeholder-val="{{ true }}">
+    <section id="case" style="max-width: 1240px; margin: 0 auto; padding: 128px 32px 0;">
+      <a data-reveal href="#cta" style="display: grid; grid-template-columns: 1fr 1fr; border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,245,247,.08); background: #141417; text-decoration: none; color: #F5F5F7;" style-hover="border-color: rgba(139,92,246,.3);">
+        <div style="aspect-ratio: 16/10; position: relative; background: radial-gradient(64% 60% at 30% 30%, color-mix(in srgb, var(--a1, #8B5CF6) 24%, transparent), transparent 65%), radial-gradient(40% 50% at 85% 80%, color-mix(in srgb, var(--a2, #6366F1) 16%, transparent), transparent 60%), #0A0A0B;">
+          <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: monospace; font-size: 11.5px; color: #52525B;">{{ t.caseImgNote }}</div>
+        </div>
+        <div style="padding: 48px; display: flex; flex-direction: column; justify-content: center; gap: 16px;">
+          <div style="display: inline-flex; align-self: flex-start; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(245,245,247,.15); font-size: 11px; font-weight: 600; letter-spacing: .12em; color: #A1A1AA; text-transform: uppercase;">{{ t.caseBadge }}</div>
+          <div style="font-size: 26px; font-weight: 600; letter-spacing: -0.015em; line-height: 1.2;">{{ t.caseTitle }}</div>
+          <div style="font-size: 15px; line-height: 1.6; color: #A1A1AA;">{{ t.caseBody }}</div>
+          <div style="font-size: 14px; font-weight: 600; color: var(--a1, #8B5CF6);">{{ t.caseLink }}</div>
+        </div>
+      </a>
+    </section>
+  </sc-if>
+
+  <!-- ============ WHY MEKA AI ============ -->
+  <section id="why" style="max-width: 1240px; margin: 0 auto; padding: 128px 32px 0;">
+    <div style="display: flex; flex-direction: column; gap: 16px; margin-bottom: 52px;">
+      <div data-reveal style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--a1, #8B5CF6), var(--a2, #6366F1));"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.whyEyebrow }}</span></div>
+      <h2 data-reveal style="margin: 0; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700; max-width: 20ch;">{{ t.whyTitle }}</h2>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;">
+      <sc-for list="{{ reasons }}" as="r" hint-placeholder-count="4">
+        <div data-reveal style="padding: 34px 32px; border-radius: 18px; background: #141417; border: 1px solid rgba(245,245,247,.07); display: flex; gap: 22px; align-items: flex-start; transition: border-color .35s, box-shadow .35s, transform .35s cubic-bezier(0.16,1,0.3,1);" style-hover="border-color: color-mix(in srgb, var(--a1, #8B5CF6) 45%, transparent); box-shadow: 0 12px 44px color-mix(in srgb, var(--a1, #8B5CF6) 18%, transparent); transform: translateY(-3px);">
+          <div style="width: 54px; height: 54px; border-radius: 14px; flex-shrink: 0; background: linear-gradient(135deg, color-mix(in srgb, var(--a1, #8B5CF6) 18%, transparent), color-mix(in srgb, var(--a2, #6366F1) 18%, transparent)); border: 1px solid color-mix(in srgb, var(--a1, #8B5CF6) 40%, transparent); display: flex; align-items: center; justify-content: center;">
+            <span style="font-size: 16px; font-weight: 700; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); -webkit-background-clip: text; background-clip: text; color: transparent;">{{ r.n }}</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="font-size: 20px; font-weight: 600; letter-spacing: -0.015em;">{{ r.title }}</div>
+            <div style="font-size: 15px; line-height: 1.6; color: #A1A1AA; text-wrap: pretty;">{{ r.body }}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section id="cta" style="max-width: 1240px; margin: 0 auto; padding: 128px 32px;">
+    <div data-reveal id="cta-band" style="border-radius: 28px; position: relative; overflow: hidden; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); padding: 80px 48px; will-change: transform; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px;">
+      <div style="position: absolute; inset: 0; background: radial-gradient(70% 90% at 50% 110%, rgba(10,10,11,.35), transparent 70%);"></div>
+      <div style="position: absolute; top: -30%; left: -10%; width: 55%; height: 90%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.16), transparent 65%); filter: blur(30px); animation: mkBlob 11s ease-in-out infinite; pointer-events: none;"></div>
+      <div style="position: absolute; bottom: -35%; right: -8%; width: 50%; height: 85%; border-radius: 50%; background: radial-gradient(circle, rgba(10,10,11,.3), transparent 65%); filter: blur(34px); animation: mkBlob 13s ease-in-out infinite reverse; pointer-events: none;"></div>
+      <h2 style="position: relative; margin: 0; font-size: clamp(2rem, 3.6vw, 3.2rem); letter-spacing: -0.025em; font-weight: 700; color: #fff; max-width: 22ch;">{{ t.ctaTitle }}</h2>
+      <p style="position: relative; margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255,255,255,.85); max-width: 52ch;">{{ t.ctaSub }}</p>
+      <a href="Meka AI - Contact.dc.html" style="position: relative; margin-top: 10px; display: inline-flex; align-items: center; height: 54px; padding: 0 34px; border-radius: 12px; background: #0A0A0B; color: #F5F5F7; font-size: 16px; font-weight: 600; text-decoration: none;" style-hover="transform: translateY(-1px); box-shadow: 0 12px 32px rgba(0,0,0,.4);">{{ t.bookCall }}</a>
+      <div style="position: relative; font-size: 12.5px; color: rgba(255,255,255,.7); letter-spacing: .04em;">{{ t.ctaMicro }}</div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE MODAL ============ -->
+  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeModal }}" style="position: fixed; inset: 0; z-index: 100; background: rgba(10,10,11,.72); backdrop-filter: blur(10px); display: flex; align-items: center; justify-content: center; padding: 32px;">
+      <div onClick="{{ stopProp }}" style="width: min(640px, 100%); max-height: 82vh; overflow: auto; border-radius: 24px; background: #141417; border: 1px solid rgba(245,245,247,.1); padding: 40px 44px 36px; display: flex; flex-direction: column; gap: 22px; box-shadow: 0 40px 120px rgba(0,0,0,.6);">
+        <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px;">
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <div style="font-size: 11px; font-weight: 600; letter-spacing: .24em; color: var(--a1, #8B5CF6); text-transform: uppercase;">{{ t.servicesEyebrow }}</div>
+            <div style="font-size: 26px; font-weight: 700; letter-spacing: -0.02em; color: #F5F5F7;">{{ modalTitle }}</div>
+          </div>
+          <button onClick="{{ closeModal }}" aria-label="Close" style="border: 1px solid rgba(245,245,247,.14); background: transparent; color: #A1A1AA; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1; flex-shrink: 0;" style-hover="color: #F5F5F7; border-color: rgba(245,245,247,.35);">✕</button>
+        </div>
+        <div style="font-size: 15px; line-height: 1.6; color: #A1A1AA; margin-top: -8px;">{{ modalPromise }}</div>
+        <sc-for list="{{ modalGroups }}" as="g" hint-placeholder-count="2">
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="font-size: 12px; font-weight: 600; letter-spacing: .16em; color: #71717A; text-transform: uppercase;">{{ g.label }}</div>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <sc-for list="{{ g.items }}" as="it" hint-placeholder-count="3">
+                <div style="display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-radius: 12px; background: #0F0F11; border: 1px solid rgba(245,245,247,.06);">
+                  <div style="width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); flex-shrink: 0;"></div>
+                  <div style="font-size: 14.5px; color: #E4E4E7;">{{ it }}</div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+        <sc-if value="{{ modalNote }}" hint-placeholder-val="{{ false }}">
+          <div style="font-size: 14px; line-height: 1.6; color: #A1A1AA; padding: 16px 18px; border-radius: 12px; border: 1px dashed rgba(245,245,247,.14); background: #0F0F11;">{{ modalNoteText }}</div>
+        </sc-if>
+        <sc-if value="{{ modalHasPage }}" hint-placeholder-val="{{ false }}">
+          <a href="{{ modalPageHref }}" style="align-self: flex-start; font-size: 14.5px; font-weight: 600; color: var(--a1, #8B5CF6); text-decoration: none;" style-hover="text-decoration: underline;">{{ t.fullPage }}</a>
+        </sc-if>
+        <a href="#cta" onClick="{{ closeModal }}" style="align-self: flex-start; display: inline-flex; align-items: center; height: 46px; padding: 0 24px; border-radius: 11px; background: linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1)); color: #fff; font-size: 14.5px; font-weight: 600; text-decoration: none; margin-top: 4px;" style-hover="filter: brightness(1.12);">{{ t.bookCall }}</a>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="border-top: 1px solid rgba(245,245,247,.07); background: #0A0A0B;">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 40px; display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr; gap: 40px;">
+      <div style="display: flex; flex-direction: column; gap: 18px;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="132" height="34" style="display: block; height: 32px; width: auto; align-self: flex-start;">
+        <div style="font-size: 14px; line-height: 1.6; color: #A1A1AA; max-width: 34ch;">{{ t.footerTagline }}</div>
+        <div style="font-size: 13px; color: #71717A; font-family: monospace;">⟨hello@mekaai.com⟩ · ⟨LinkedIn⟩ · ⟨Instagram⟩</div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: .18em; color: #71717A; text-transform: uppercase; margin-bottom: 4px;">{{ t.navServices }}</div>
+        <sc-for list="{{ services }}" as="svc" hint-placeholder-count="4">
+          <a href="{{ svc.pageHref }}" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ svc.title }}</a>
+        </sc-for>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: .18em; color: #71717A; text-transform: uppercase; margin-bottom: 4px;">{{ t.footerCompany }}</div>
+        <a href="Meka AI - About.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navAbout }}</a>
+        <a href="#process" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navProcess }}</a>
+        <a href="Meka AI - Work.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.navWork }}</a>
+        <a href="Meka AI - Contact.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.footerContact }}</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: .18em; color: #71717A; text-transform: uppercase; margin-bottom: 4px;">{{ t.footerResources }}</div>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+        <a href="Meka AI - FAQ.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">FAQ</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: .18em; color: #71717A; text-transform: uppercase; margin-bottom: 4px;">Legal</div>
+        <a href="Meka AI - Legal.dc.html#privacy" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.footerPrivacy }}</a>
+        <a href="Meka AI - Legal.dc.html#cookies" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Cookies</a>
+        <a href="Meka AI - Legal.dc.html#terms" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.footerTerms }}</a>
+      </div>
+    </div>
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 36px; font-size: 13px; color: #52525B;">{{ t.footerCopyright }}</div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;accent&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;violet-indigo&quot;, &quot;blue-cyan&quot;], &quot;default&quot;: &quot;violet-indigo&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Brand&quot; },
+  &quot;showMetrics&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot; },
+  &quot;showSampleCase&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot; }
+}">
+class Component extends DCLogic {
+  state = { lang: (() => { try { return localStorage.getItem('meka-lang') || 'en'; } catch (e) { return 'en'; } })(), open: null };
+
+  static SERVICE_PAGES = ['Meka AI - Service - Process Automation.dc.html', 'Meka AI - Service - AI Agents.dc.html', 'Meka AI - Service - Systems Integration.dc.html', 'Meka AI - Service - Strategy Consulting.dc.html'];
+
+  static AGENT_EN = {
+    'Agente de Voz Profesional': 'Professional Voice Agent',
+    'Agente Whatsapp Profesional': 'Professional WhatsApp Agent',
+    'Agente Google Reviews': 'Google Reviews Agent',
+    'Agente de Generación de Vídeos Virales con IA': 'AI Viral Video Generation Agent',
+    'Agente Guionista Youtube': 'YouTube Scriptwriter Agent',
+    'Creador de Vídeos Automático POV Virales': 'Automatic Viral POV Video Creator',
+    'Agente LinkedIn Manager Automático': 'Automatic LinkedIn Manager Agent',
+    'Agente Voz en la Web Agendador': 'Web Voice Booking Agent',
+    'Agente Blog SEO Expert': 'SEO Expert Blog Agent',
+    'Agente Blog SEO Experto (Google Trends)': 'SEO Expert Blog Agent (Google Trends)',
+    'Agente Base de Datos Vectorial Profesional': 'Professional Vector Database Agent',
+    'Agente NewsLetter Automático': 'Automatic Newsletter Agent',
+    'Agente E-Mail Scraping + Icebreaker': 'E-Mail Scraping + Icebreaker Agent',
+    'Agente Gestor Contabilidad': 'Accounting Manager Agent'
+  };
+
+  agentName(name) {
+    return this.state.lang === 'en' ? (Component.AGENT_EN[name] || name) : name;
+  }
+
+  static AGENT_GROUPS = [
+    [
+      { label: { en: 'Social media content', es: 'Contenido en redes sociales' }, items: ['Agente de Generación de Vídeos Virales con IA', 'Creador de Vídeos Automático POV Virales', 'Agente Guionista Youtube', 'Agente LinkedIn Manager Automático'] },
+      { label: { en: 'Marketing & back-office', es: 'Marketing y back-office' }, items: ['Agente NewsLetter Automático', 'Agente E-Mail Scraping + Icebreaker', 'Agente Gestor Contabilidad'] },
+      { label: { en: 'Web', es: 'Web' }, items: ['Agente Blog SEO Expert', 'Agente Blog SEO Experto (Google Trends)'] }
+    ],
+    [
+      { label: { en: 'Voice & messaging', es: 'Voz y mensajería' }, items: ['Agente de Voz Profesional', 'Agente Whatsapp Profesional', 'Agente Voz en la Web Agendador'] },
+      { label: { en: 'Reputation', es: 'Reputación' }, items: ['Agente Google Reviews'] }
+    ],
+    [
+      { label: { en: 'E-commerce & data', es: 'E-commerce y datos' }, items: ['Agente Base de Datos Vectorial Profesional'] }
+    ],
+    []
+  ];
+
+  static STRATEGY_NOTE = {
+    en: 'Strategy & consulting defines which of these agents to deploy first — you leave with a prioritized, ROI-quantified roadmap.',
+    es: 'La consultoría define qué agentes desplegar primero — sales con un roadmap priorizado y con ROI cuantificado.'
+  };
+
+  static I18N = {
+    en: {
+      navServices: 'Services', navWork: 'Work', navProcess: 'Process', navAbout: 'About',
+      bookCall: 'Book a Call',
+      heroEyebrow: 'AI Automation Agency',
+      heroTitle: 'AI that runs your most critical processes.',
+      heroT1: 'AI that runs your most ',
+      heroT2: 'critical processes.',
+      marqueeLabel: 'The agents we build & deploy',
+      fullPage: 'See the full service page →',
+      heroSub: 'Meka AI builds automations and autonomous agents that cut costs, remove bottlenecks, and generate value inside your core operations — in weeks, not quarters.',
+      heroSecondary: 'See our services',
+      heroTrust: 'Trusted by operations and technology leaders.',
+      stats: [
+        { value: '⟨X⟩%', label: 'lower process cost' },
+        { value: '⟨X⟩+ hrs', label: 'saved per week' },
+        { value: '⟨X⟩ wks', label: 'to positive ROI' }
+      ],
+      statsNote: '⟨replace with real metrics or client logos — never fabricate⟩',
+      problemEyebrow: 'The Problem',
+      problemTitle: 'Your best people are stuck doing work AI should be doing.',
+      pains: ['Rising operational cost', 'Slow, error-prone workflows', 'Teams buried in repetitive tasks'],
+      problemImgNote: '⟨ image: manual vs automated process ⟩',
+      servicesEyebrow: 'Services', servicesTitle: 'What we build.', explore: 'Explore →',
+      services: [
+        { title: 'Process Automation', promise: 'Automate the most inefficient operations in any department.', imgNote: '⟨ image: automation pipelines ⟩' },
+        { title: 'AI Agents & Chatbots', promise: 'Autonomous agents that make decisions and take action.', imgNote: '⟨ image: autonomous agent ⟩' },
+        { title: 'AI Systems Integration', promise: 'Bring AI into the systems you already run.', imgNote: '⟨ image: systems integration ⟩' },
+        { title: 'AI Strategy & Consulting', promise: "Know what's worth building before you build it.", imgNote: '⟨ image: strategy roadmap ⟩' }
+      ],
+      processEyebrow: 'How we work',
+      processTitle: 'From audit to impact — a clear path.',
+      steps: [
+        { name: 'Audit', desc: 'We map your critical processes and quantify the opportunity — time, cost, and error rates.' },
+        { name: 'Design', desc: 'We architect the solution and define hard ROI targets before a single line is built.' },
+        { name: 'Build', desc: 'We develop and integrate with your existing stack — safely, with staged testing.' },
+        { name: 'Deploy', desc: 'We ship to production with monitoring and guardrails from day one.' },
+        { name: 'Optimize', desc: 'We measure results, iterate, and scale what works across the operation.' }
+      ],
+      caseBadge: 'Sample case study',
+      caseTitle: '⟨Client⟩ cut invoice processing time by ⟨X⟩%',
+      caseBody: 'Replace with a real engagement — industry, timeline, and before→after results. This card is a template and is clearly labeled as a sample.',
+      caseLink: 'Read the case →',
+      caseImgNote: '⟨ case study visual ⟩',
+      whyEyebrow: 'Why Meka AI', whyTitle: 'Why enterprises choose Meka AI.',
+      reasons: [
+        { title: 'ROI-first', body: 'We quantify the value before we build anything.' },
+        { title: 'Production-grade & safe', body: 'Monitoring, guardrails, and human-in-the-loop by default.' },
+        { title: 'Fast time-to-value', body: 'Working automation in weeks, not quarters.' },
+        { title: "We integrate, we don't disrupt", body: 'Built on the stack you already run. No rip-and-replace.' }
+      ],
+      ctaTitle: 'Ready to put AI to work in your business?',
+      ctaSub: "Book a free 30-minute call. We'll find one high-ROI process to automate first.",
+      ctaMicro: 'Reply within 24h · No lock-in',
+      footerTagline: 'We embed AI into the processes that move your P&L — value in weeks, not quarters.',
+      footerCompany: 'Company', footerContact: 'Contact', footerPrivacy: 'Privacy', footerTerms: 'Terms', footerResources: 'Resources',
+      footerCopyright: '© 2026 Meka AI · Colombia — Serving clients worldwide.'
+    },
+    es: {
+      navServices: 'Servicios', navWork: 'Casos', navProcess: 'Proceso', navAbout: 'Nosotros',
+      bookCall: 'Agenda una llamada',
+      heroEyebrow: 'Agencia de Automatización con IA',
+      heroTitle: 'IA que opera tus procesos más críticos.',
+      heroT1: 'IA que opera tus procesos ',
+      heroT2: 'más críticos.',
+      marqueeLabel: 'Los agentes que construimos y desplegamos',
+      fullPage: 'Ver la página completa del servicio →',
+      heroSub: 'Meka AI construye automatizaciones y agentes autónomos que reducen costos, eliminan cuellos de botella y generan valor dentro de tus operaciones clave — en semanas, no trimestres.',
+      heroSecondary: 'Conoce nuestros servicios',
+      heroTrust: 'La confianza de líderes de operaciones y tecnología.',
+      stats: [
+        { value: '⟨X⟩%', label: 'menos costo por proceso' },
+        { value: '⟨X⟩+ hrs', label: 'ahorradas por semana' },
+        { value: '⟨X⟩ sem', label: 'hasta ROI positivo' }
+      ],
+      statsNote: '⟨reemplaza con métricas reales o logos de clientes — nunca inventar⟩',
+      problemEyebrow: 'El problema',
+      problemTitle: 'Tu mejor gente está atrapada haciendo trabajo que la IA debería hacer.',
+      pains: ['Costos operativos en aumento', 'Flujos lentos y propensos a errores', 'Equipos sepultados en tareas repetitivas'],
+      problemImgNote: '⟨ imagen: proceso manual vs automatizado ⟩',
+      servicesEyebrow: 'Servicios', servicesTitle: 'Qué construimos.', explore: 'Explorar →',
+      services: [
+        { title: 'Automatización de procesos', promise: 'Automatiza las operaciones más ineficientes de cualquier área.', imgNote: '⟨ imagen: pipelines de automatización ⟩' },
+        { title: 'Agentes de IA y chatbots', promise: 'Agentes autónomos que deciden y actúan.', imgNote: '⟨ imagen: agente autónomo ⟩' },
+        { title: 'Integración de sistemas con IA', promise: 'Lleva la IA a los sistemas que ya usas.', imgNote: '⟨ imagen: integración de sistemas ⟩' },
+        { title: 'Estrategia y consultoría de IA', promise: 'Sabe qué vale la pena construir antes de construirlo.', imgNote: '⟨ imagen: roadmap estratégico ⟩' }
+      ],
+      processEyebrow: 'Cómo trabajamos',
+      processTitle: 'De la auditoría al impacto — un camino claro.',
+      steps: [
+        { name: 'Auditoría', desc: 'Mapeamos tus procesos críticos y cuantificamos la oportunidad: tiempo, costo y errores.' },
+        { name: 'Diseño', desc: 'Diseñamos la solución y definimos metas duras de ROI antes de construir una sola línea.' },
+        { name: 'Construcción', desc: 'Desarrollamos e integramos con tu stack actual — de forma segura y con pruebas por etapas.' },
+        { name: 'Despliegue', desc: 'Llevamos a producción con monitoreo y guardrails desde el día uno.' },
+        { name: 'Optimización', desc: 'Medimos resultados, iteramos y escalamos lo que funciona en toda la operación.' }
+      ],
+      caseBadge: 'Caso de ejemplo',
+      caseTitle: '⟨Cliente⟩ redujo el tiempo de procesamiento de facturas en ⟨X⟩%',
+      caseBody: 'Reemplaza con un proyecto real — industria, plazos y resultados antes→después. Esta tarjeta es una plantilla y está claramente marcada como ejemplo.',
+      caseLink: 'Ver el caso →',
+      caseImgNote: '⟨ visual del caso de estudio ⟩',
+      whyEyebrow: 'Por qué Meka AI', whyTitle: 'Por qué las empresas eligen Meka AI.',
+      reasons: [
+        { title: 'ROI primero', body: 'Cuantificamos el valor antes de construir cualquier cosa.' },
+        { title: 'Listo para producción y seguro', body: 'Monitoreo, guardrails y humano-en-el-loop por defecto.' },
+        { title: 'Valor en semanas', body: 'Automatización funcionando en semanas, no trimestres.' },
+        { title: 'Integramos, no interrumpimos', body: 'Construido sobre tu stack actual. Sin rip-and-replace.' }
+      ],
+      ctaTitle: '¿Listo para poner la IA a trabajar en tu negocio?',
+      ctaSub: 'Agenda una llamada gratuita de 30 minutos. Encontraremos un proceso de alto ROI para automatizar primero.',
+      ctaMicro: 'Respuesta en 24h · Sin permanencia',
+      footerTagline: 'Integramos IA en los procesos que mueven tu P&L — valor en semanas, no trimestres.',
+      footerCompany: 'Compañía', footerContact: 'Contacto', footerPrivacy: 'Privacidad', footerTerms: 'Términos', footerResources: 'Recursos',
+      footerCopyright: '© 2026 Meka AI · Colombia — Clientes en todo el mundo.'
+    }
+  };
+
+  applyAccent() {
+    const blue = this.props.accent === 'blue-cyan';
+    document.documentElement.style.setProperty('--a1', blue ? '#3B82F6' : '#8B5CF6');
+    document.documentElement.style.setProperty('--a2', blue ? '#22D3EE' : '#6366F1');
+  }
+
+  setLang(lang) {
+    try { localStorage.setItem('meka-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+  }
+
+  _node(ctx, x, y, r, color, blur) {
+    ctx.save(); ctx.shadowColor = color; ctx.shadowBlur = blur || 24;
+    const g = ctx.createRadialGradient(x - r * .3, y - r * .3, 0, x, y, r);
+    g.addColorStop(0, '#EDE9FE'); g.addColorStop(.4, color); g.addColorStop(1, color);
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill(); ctx.restore();
+  }
+
+  _grad(ctx, x1, y1, x2, y2) {
+    const g = ctx.createLinearGradient(x1, y1, x2, y2);
+    g.addColorStop(0, '#8B5CF6'); g.addColorStop(1, '#6366F1'); return g;
+  }
+
+  _dust(cv, ctx, w, h, p) {
+    if (!cv._dust) cv._dust = Array.from({ length: 26 }, () => [Math.random(), Math.random(), Math.random(), Math.random()]);
+    cv._dust.forEach(([fx, fy, s, ph]) => {
+      const x = ((fx + p * .05 * (ph > .5 ? 1 : -1)) % 1) * w;
+      const y = ((fy - p * .04) % 1 + 1) % 1 * h;
+      ctx.save(); ctx.globalAlpha = .1 + s * .3;
+      ctx.fillStyle = ph > .5 ? '#8B5CF6' : '#6366F1';
+      ctx.beginPath(); ctx.arc(x, y, .8 + s * 1.8, 0, 7); ctx.fill(); ctx.restore();
+    });
+  }
+
+  _curve(ctx, x1, y1, x2, y2, bow) {
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
+    ctx.beginPath(); ctx.moveTo(x1, y1);
+    ctx.quadraticCurveTo(mx - dy / L * bow, my + dx / L * bow, x2, y2);
+  }
+
+  _curvePoint(x1, y1, x2, y2, bow, t) {
+    const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+    const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1;
+    const cx = mx - dy / L * bow, cy = my + dx / L * bow;
+    const u = 1 - t;
+    return [u * u * x1 + 2 * u * t * cx + t * t * x2, u * u * y1 + 2 * u * t * cy + t * t * y2];
+  }
+
+  drawCanvas(cv, p) {
+    const ctx = cv.getContext('2d');
+    const w = cv.width, h = cv.height;
+    const V = '#8B5CF6', I = '#6366F1';
+    ctx.clearRect(0, 0, w, h);
+    ctx.lineCap = 'round';
+    const type = cv.getAttribute('data-anim-type');
+    this._dust(cv, ctx, w, h, p);
+
+    if (type === 'automation') {
+      if (!cv._flows) cv._flows = Array.from({ length: 6 }, (_, i) => ({
+        y0: (.08 + i * .168) * h / h, wob: (Math.random() * 2 - 1)
+      }));
+      const cxp = .56 * w, cyp = .5 * h;
+      // chaotic curved streams converging
+      cv._flows.forEach((fl, i) => {
+        const y0 = (.08 + i * .168) * h;
+        ctx.save(); ctx.shadowColor = i % 2 ? I : V; ctx.shadowBlur = 14;
+        ctx.strokeStyle = this._grad(ctx, 0, y0, cxp, cyp);
+        ctx.lineWidth = 2.5 + p * 1.5; ctx.globalAlpha = .35 + p * .55;
+        ctx.beginPath(); ctx.moveTo(-16, y0);
+        const wob = fl.wob * (.14 * h) * (1 - p * .55);
+        ctx.bezierCurveTo(.2 * w, y0 + wob, .38 * w, cyp + wob * .5, cxp, cyp);
+        ctx.stroke(); ctx.restore();
+        // input node sliding along stream start
+        this._node(ctx, (.06 + i * .02) * w + p * .05 * w, y0 + fl.wob * 4, 4.5 + (i % 3), i % 2 ? I : V, 16);
+      });
+      // clean output beam with traveling pulses
+      ctx.save(); ctx.shadowColor = V; ctx.shadowBlur = 20;
+      ctx.strokeStyle = this._grad(ctx, cxp, cyp, w, cyp); ctx.lineWidth = 4.5; ctx.globalAlpha = .85;
+      ctx.beginPath(); ctx.moveTo(cxp, cyp); ctx.lineTo(w + 16, cyp); ctx.stroke(); ctx.restore();
+      [0, .5].forEach((off) => {
+        const t = (p * 1.6 + off) % 1;
+        this._node(ctx, cxp + t * (w - cxp), cyp, 4, '#EDE9FE', 20);
+      });
+      // converge node with halo
+      ctx.save(); ctx.strokeStyle = 'rgba(139,92,246,.3)'; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.arc(cxp, cyp, 26 + p * 10, 0, 7); ctx.stroke(); ctx.restore();
+      this._node(ctx, cxp, cyp, 14 * (.75 + p * .45), V, 42 + p * 28);
+    }
+
+    if (type === 'agents') {
+      const cx = .5 * w, cy = .48 * h;
+      const rings = [{ rx: .3 * w, ry: .2 * h, n: 3, sp: 1.3, dir: 1 }, { rx: .44 * w, ry: .34 * h, n: 4, sp: .8, dir: -1 }];
+      // orbit paths
+      rings.forEach((rg) => {
+        ctx.save(); ctx.strokeStyle = 'rgba(139,92,246,.16)'; ctx.lineWidth = 1.3;
+        ctx.beginPath(); ctx.ellipse(cx, cy, rg.rx, rg.ry, 0, 0, 7); ctx.stroke(); ctx.restore();
+      });
+      rings.forEach((rg, ri) => {
+        for (let k = 0; k < rg.n; k++) {
+          const a = k / rg.n * Math.PI * 2 + p * rg.sp * rg.dir * 2.4 + ri;
+          const x = cx + Math.cos(a) * rg.rx, y = cy + Math.sin(a) * rg.ry;
+          // trail (arc segment behind satellite)
+          ctx.save(); ctx.strokeStyle = ri % 2 ? I : V; ctx.lineWidth = 2.5;
+          ctx.shadowColor = V; ctx.shadowBlur = 10;
+          const trail = .55;
+          for (let s = 0; s < 8; s++) {
+            const a2 = a - rg.dir * (s / 8) * trail, a3 = a - rg.dir * ((s + 1) / 8) * trail;
+            ctx.globalAlpha = .5 * (1 - s / 8);
+            ctx.beginPath();
+            ctx.moveTo(cx + Math.cos(a2) * rg.rx, cy + Math.sin(a2) * rg.ry);
+            ctx.lineTo(cx + Math.cos(a3) * rg.rx, cy + Math.sin(a3) * rg.ry);
+            ctx.stroke();
+          }
+          ctx.restore();
+          // curved connection lighting up cyclically
+          const lit = Math.pow(Math.max(0, Math.sin((p * 3 + k / rg.n + ri * .5) * Math.PI * 2)), 3);
+          if (lit > .04) {
+            ctx.save(); ctx.strokeStyle = this._grad(ctx, cx, cy, x, y); ctx.lineWidth = 2;
+            ctx.globalAlpha = .12 + lit * .7; ctx.shadowColor = V; ctx.shadowBlur = 8 + lit * 10;
+            this._curve(ctx, cx, cy, x, y, 26 * (ri ? -1 : 1)); ctx.stroke(); ctx.restore();
+            const [px, py] = this._curvePoint(cx, cy, x, y, 26 * (ri ? -1 : 1), lit);
+            ctx.save(); ctx.globalAlpha = lit; this._node(ctx, px, py, 3, '#EDE9FE', 14); ctx.restore();
+          }
+          this._node(ctx, x, y, 6.5 + (k % 2) * 2.5, (k + ri) % 2 ? I : V, 20);
+        }
+      });
+      // pulsing core
+      ctx.save(); ctx.strokeStyle = 'rgba(139,92,246,.28)'; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.arc(cx, cy, 30 + Math.sin(p * 9) * 5 + p * 6, 0, 7); ctx.stroke(); ctx.restore();
+      this._node(ctx, cx, cy, 19 * (.8 + p * .3), V, 55 + p * 40);
+      this._node(ctx, cx, cy, 7.5, '#EDE9FE', 14);
+    }
+
+    if (type === 'integration') {
+      const hx = .5 * w, hy = .48 * h;
+      const sys = [[.14, .16], [.86, .18], [.12, .82], [.88, .8], [.5, .1]].map(([fx, fy]) => [fx * w, fy * h]);
+      sys.forEach(([x, y], i) => {
+        const t = Math.min(1, Math.max(0, p * 1.7 - i * .1));
+        const bow = (i % 2 ? -1 : 1) * 42;
+        // bridge drawing in
+        if (t > 0) {
+          ctx.save(); ctx.strokeStyle = this._grad(ctx, x, y, hx, hy); ctx.lineWidth = 2.5;
+          ctx.globalAlpha = .3 + t * .5; ctx.shadowColor = V; ctx.shadowBlur = 10;
+          ctx.setLineDash([900 * t, 900]);
+          this._curve(ctx, x, y, hx, hy, bow); ctx.stroke(); ctx.restore();
+        }
+        // bidirectional pulses
+        if (t > .6) {
+          const t1 = (p * 1.8 + i * .21) % 1, t2 = 1 - ((p * 1.4 + i * .37) % 1);
+          const [ax, ay] = this._curvePoint(x, y, hx, hy, bow, t1);
+          const [bx2, by2] = this._curvePoint(x, y, hx, hy, bow, t2);
+          this._node(ctx, ax, ay, 3.2, '#EDE9FE', 14);
+          ctx.save(); ctx.globalAlpha = .8; this._node(ctx, bx2, by2, 2.6, I, 12); ctx.restore();
+        }
+        // system node: glowing circle + outer ring
+        ctx.save(); ctx.strokeStyle = 'rgba(245,245,247,.18)'; ctx.lineWidth = 1.3;
+        ctx.beginPath(); ctx.arc(x, y, 20 + t * 5, 0, 7); ctx.stroke(); ctx.restore();
+        this._node(ctx, x, y, 8 + t * 3, i % 2 ? I : V, 18 + t * 10);
+      });
+      // hub: double halo + core
+      ctx.save(); ctx.strokeStyle = 'rgba(139,92,246,.32)'; ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.arc(hx, hy, 34 + p * 8, 0, 7); ctx.stroke();
+      ctx.strokeStyle = 'rgba(99,102,241,.18)';
+      ctx.beginPath(); ctx.arc(hx, hy, 48 + p * 12, 0, 7); ctx.stroke(); ctx.restore();
+      this._node(ctx, hx, hy, 17 * (.8 + p * .35), V, 50 + p * 35);
+      this._node(ctx, hx, hy, 6.5, '#EDE9FE', 12);
+    }
+
+    if (type === 'strategy') {
+      const pts = [[.06, .9], [.29, .73], [.5, .53], [.71, .33], [.94, .1]].map(([fx, fy]) => [fx * w, fy * h]);
+      // faint full path
+      ctx.save(); ctx.strokeStyle = 'rgba(139,92,246,.14)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let k = 1; k < pts.length; k++) {
+        const [px, py] = pts[k - 1], [x, y] = pts[k];
+        ctx.bezierCurveTo(px + (x - px) * .5, py, px + (x - px) * .5, y, x, y);
+      }
+      ctx.stroke(); ctx.restore();
+      // drawn portion
+      let L = 0;
+      for (let k = 1; k < pts.length; k++) L += Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]) * 1.15;
+      ctx.save(); ctx.strokeStyle = this._grad(ctx, pts[0][0], pts[0][1], pts[4][0], pts[4][1]); ctx.lineWidth = 4.5;
+      ctx.shadowColor = V; ctx.shadowBlur = 18;
+      ctx.setLineDash([L * p, L]);
+      ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+      for (let k = 1; k < pts.length; k++) {
+        const [px, py] = pts[k - 1], [x, y] = pts[k];
+        ctx.bezierCurveTo(px + (x - px) * .5, py, px + (x - px) * .5, y, x, y);
+      }
+      ctx.stroke(); ctx.restore();
+      const seg = p * 4;
+      pts.forEach(([x, y], k) => {
+        const on = seg >= k - .1;
+        const active = Math.abs(seg - k) < .55;
+        // baseline drop tick
+        ctx.save(); ctx.strokeStyle = 'rgba(245,245,247,.07)'; ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.moveTo(x, y + 14); ctx.lineTo(x, .96 * h); ctx.stroke(); ctx.restore();
+        if (active) {
+          const halo = 22 + ((p * 6) % 1) * 16;
+          ctx.save(); ctx.globalAlpha = .5 * (1 - ((p * 6) % 1));
+          ctx.strokeStyle = V; ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(x, y, halo, 0, 7); ctx.stroke(); ctx.restore();
+        }
+        ctx.save(); ctx.strokeStyle = 'rgba(245,245,247,' + (on ? 0.22 : 0.08) + ')'; ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.arc(x, y, 20 + k * 4, 0, 7); ctx.stroke(); ctx.restore();
+        ctx.save(); ctx.globalAlpha = on ? 1 : .35;
+        this._node(ctx, x, y, (8 + k * 2.8) * (on ? 1 : .6), k % 2 ? I : V, on ? 26 + k * 7 : 10);
+        ctx.restore();
+      });
+    }
+
+    if (type === 'problem') {
+      if (!cv._lines) cv._lines = Array.from({ length: 9 }, (_, li) => ({
+        off: Array.from({ length: 11 }, () => Math.random() * 2 - 1),
+        base: .12 + Math.random() * .76,
+        lane: li % 3
+      }));
+      const ease = p < .5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+      const lanes = [.28, .5, .72];
+      cv._lines.forEach((ln, li) => {
+        const baseY = (ln.base + (lanes[ln.lane] - ln.base) * ease) * h;
+        const amp = .34 * h * (1 - ease);
+        const pts = [];
+        for (let k = 0; k < 11; k++) {
+          const x = (k / 10) * (w + 40) - 20;
+          pts.push([x, baseY + ln.off[k] * amp]);
+        }
+        const cr = Math.round(228 - ease * (228 - 139)), cg = Math.round(70 + ease * (92 - 70)), cb = Math.round(72 + ease * (246 - 72));
+        ctx.save();
+        ctx.strokeStyle = 'rgba(' + cr + ',' + cg + ',' + cb + ',' + (.28 + ease * .55) + ')';
+        ctx.lineWidth = 2 + ease * 2;
+        ctx.shadowColor = ease > .5 ? '#8B5CF6' : '#E44848'; ctx.shadowBlur = 8 + ease * 12;
+        ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+        for (let k = 1; k < pts.length - 1; k++) {
+          const xc = (pts[k][0] + pts[k + 1][0]) / 2, yc = (pts[k][1] + pts[k + 1][1]) / 2;
+          ctx.quadraticCurveTo(pts[k][0], pts[k][1], xc, yc);
+        }
+        ctx.stroke(); ctx.restore();
+      });
+      if (ease > .55) {
+        const t2 = (ease - .55) / .45;
+        lanes.forEach((fy, li) => {
+          [.22, .52, .82].forEach((fx, k) => {
+            ctx.save(); ctx.globalAlpha = Math.min(1, t2 * 1.4 - k * .15);
+            if (ctx.globalAlpha > 0) this._node(ctx, fx * w, fy * h, 6.5, (li + k) % 2 ? I : V, 18);
+            ctx.restore();
+          });
+        });
+      }
+    }
+  }
+
+  setupHeroNet() {
+    const cv = document.getElementById('hero-net');
+    if (!cv) return;
+    const ctx = cv.getContext('2d');
+    const resize = () => {
+      const host = cv.parentElement;
+      cv.width = host.offsetWidth;
+      cv.height = host.offsetHeight;
+    };
+    resize();
+    window.addEventListener('resize', resize);
+    this._heroResize = resize;
+    const N = 52;
+    const pts = Array.from({ length: N }, () => ({
+      x: Math.random(), y: Math.random(),
+      vx: (Math.random() - .5) * .00055, vy: (Math.random() - .5) * .00055
+    }));
+    let mouse = null;
+    const host = cv.parentElement;
+    host.addEventListener('mousemove', (e) => {
+      const r = cv.getBoundingClientRect();
+      mouse = { x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.height };
+    });
+    host.addEventListener('mouseleave', () => { mouse = null; });
+    const tick = () => {
+      this._heroRaf = requestAnimationFrame(tick);
+      const r = cv.getBoundingClientRect();
+      if (r.bottom < 0 || document.hidden) return;
+      const w = cv.width, h = cv.height;
+      ctx.clearRect(0, 0, w, h);
+      pts.forEach((p) => {
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < 0 || p.x > 1) p.vx *= -1;
+        if (p.y < 0 || p.y > 1) p.vy *= -1;
+        if (mouse) {
+          const dx = mouse.x - p.x, dy = mouse.y - p.y, d = Math.hypot(dx, dy);
+          if (d < .16 && d > .001) { p.x -= dx / d * .0016; p.y -= dy / d * .0016; }
+        }
+      });
+      const R = 150;
+      for (let i = 0; i < N; i++) {
+        for (let j = i + 1; j < N; j++) {
+          const dx = (pts[i].x - pts[j].x) * w, dy = (pts[i].y - pts[j].y) * h;
+          const d = Math.hypot(dx, dy);
+          if (d < R) {
+            ctx.strokeStyle = (i + j) % 2 ? 'rgba(99,102,241,' + ((1 - d / R) * .17) + ')' : 'rgba(139,92,246,' + ((1 - d / R) * .17) + ')';
+            ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(pts[i].x * w, pts[i].y * h); ctx.lineTo(pts[j].x * w, pts[j].y * h); ctx.stroke();
+          }
+        }
+      }
+      pts.forEach((p, i) => {
+        ctx.fillStyle = i % 2 ? 'rgba(139,92,246,.5)' : 'rgba(99,102,241,.5)';
+        ctx.beginPath(); ctx.arc(p.x * w, p.y * h, i % 7 === 0 ? 2.6 : 1.6, 0, 7); ctx.fill();
+      });
+    };
+    tick();
+  }
+
+  scrubCanvases() {
+    const vh = window.innerHeight;
+    document.querySelectorAll('canvas[data-anim-canvas]').forEach((cv) => {
+      const r = cv.getBoundingClientRect();
+      if (r.bottom < -80 || r.top > vh + 80) return;
+      const p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+      if (cv._p != null && Math.abs(cv._p - p) < 0.003) return;
+      cv._p = p;
+      this.drawCanvas(cv, p);
+    });
+  }
+
+  setupScrollScrub() {
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+    const heroCopy = $('#hero-copy');
+    const heroGlow = $('#hero-glow');
+    const pinWrap = $('[data-pin-wrap]');
+    const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+    const p0 = $$('[data-step-panel]');
+    if (p0[0]) p0[0].style.opacity = '1';
+
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const panels = $$('[data-step-panel]');
+      const dots = $$('[data-step-dot] > div');
+      const nodes = $$('[data-orbit-node]');
+      const orb = $('#pin-orb');
+      const ring = $('#pin-ring');
+      const visual = $('#pin-visual');
+      const ctaBand = $('#cta-band');
+      const y = window.scrollY;
+      if (heroCopy) {
+        heroCopy.style.transform = 'translateY(' + (y * 0.22) + 'px)';
+        heroCopy.style.opacity = String(clamp(1 - y / 620, 0, 1));
+      }
+      if (heroGlow) heroGlow.style.transform = 'translateY(' + (y * 0.1) + 'px)';
+
+      if (pinWrap && panels.length) {
+        const rect = pinWrap.getBoundingClientRect();
+        const total = pinWrap.offsetHeight - window.innerHeight;
+        const p = clamp(-rect.top / total, 0, 1);
+        const n = panels.length;
+        const f = p * n;
+        panels.forEach((panel, i) => {
+          const d = f - i;
+          let op = 0, ty = 26;
+          if (d >= 0 && d < 1) { op = d < 0.75 ? 1 : 1 - (d - 0.75) / 0.25; ty = 0; }
+          else if (d >= -0.35 && d < 0) { op = 1 + d / 0.35; ty = -d * 74; }
+          else if (d >= 1) { ty = -26; }
+          if (i === 0 && f < 0.05) { op = 1; ty = 0; }
+          panel.style.opacity = String(clamp(op, 0, 1));
+          panel.style.transform = 'translateY(' + ty + 'px)';
+        });
+        const active = clamp(Math.floor(f), 0, n - 1);
+        dots.forEach((dot, i) => { dot.style.transform = 'scaleX(' + clamp(f - i, 0, 1) + ')'; });
+        nodes.forEach((node, i) => {
+          const on = i <= active;
+          node.style.background = on ? 'linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1))' : '#141417';
+          node.style.borderColor = on ? 'transparent' : 'rgba(245,245,247,.3)';
+          node.style.boxShadow = on ? '0 0 18px color-mix(in srgb, var(--a1, #8B5CF6) 70%, transparent)' : 'none';
+        });
+        if (ring) ring.style.transform = 'rotate(' + (p * 160) + 'deg)';
+        if (orb) orb.style.transform = 'scale(' + (0.8 + p * 0.35) + ')';
+        if (visual) visual.style.transform = 'rotate(' + (p * -12) + 'deg)';
+      }
+
+      if (ctaBand) {
+        const r = ctaBand.getBoundingClientRect();
+        const vis = clamp((window.innerHeight - r.top) / (r.height * 0.9), 0, 1);
+        ctaBand.style.transform = 'scale(' + (0.94 + vis * 0.06) + ')';
+      }
+
+      this.scrubCanvases();
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    this._onScroll = onScroll;
+    this._update = update;
+    update();
+  }
+
+  staticProcessFallback() {
+    const pinWrap = document.querySelector('[data-pin-wrap]');
+    if (pinWrap) pinWrap.style.height = 'auto';
+    const sticky = pinWrap && pinWrap.firstElementChild;
+    if (sticky) { sticky.style.position = 'static'; sticky.style.height = 'auto'; sticky.style.padding = '96px 0'; }
+    const panelsBox = document.querySelector('#pin-panels');
+    if (panelsBox) { panelsBox.style.minHeight = '0'; panelsBox.style.display = 'flex'; panelsBox.style.flexDirection = 'column'; panelsBox.style.gap = '32px'; }
+    document.querySelectorAll('[data-step-panel]').forEach((p) => { p.style.position = 'static'; p.style.opacity = '1'; });
+    document.querySelectorAll('[data-step-dot] > div').forEach((d) => { d.style.transform = 'scaleX(1)'; });
+    document.querySelectorAll('[data-orbit-node]').forEach((n) => {
+      n.style.background = 'linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1))';
+      n.style.borderColor = 'transparent';
+    });
+    document.querySelectorAll('canvas[data-anim-canvas]').forEach((cv) => this.drawCanvas(cv, 0.75));
+  }
+
+  componentDidMount() {
+    this.applyAccent();
+    document.documentElement.lang = this.state.lang;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { this.staticProcessFallback(); return; }
+    this.setupScrollScrub();
+    this.setupHeroNet();
+    const els = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -4% 0px' });
+    els.forEach((el, i) => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(22px)';
+      el.style.transition = 'opacity .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's, transform .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's';
+      io.observe(el);
+    });
+    this._io = io;
+  }
+
+  componentDidUpdate() {
+    this.applyAccent();
+    if (this._update) this._update();
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+    if (this._onScroll) {
+      window.removeEventListener('scroll', this._onScroll);
+      window.removeEventListener('resize', this._onScroll);
+    }
+    if (this._heroRaf) cancelAnimationFrame(this._heroRaf);
+    if (this._heroResize) window.removeEventListener('resize', this._heroResize);
+  }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = Component.I18N[lang] || Component.I18N.en;
+    const angles = [0, 72, 144, 216, 288];
+    const nums = ['01', '02', '03', '04', '05'];
+    const bgs = [
+      'radial-gradient(70% 65% at 30% 30%, color-mix(in srgb, var(--a1, #8B5CF6) 26%, transparent), transparent 65%), #0A0A0B',
+      'radial-gradient(60% 60% at 70% 35%, color-mix(in srgb, var(--a2, #6366F1) 26%, transparent), transparent 65%), #0A0A0B',
+      'radial-gradient(65% 60% at 50% 75%, color-mix(in srgb, var(--a1, #8B5CF6) 22%, transparent), transparent 65%), #0A0A0B',
+      'radial-gradient(60% 70% at 25% 70%, color-mix(in srgb, var(--a2, #6366F1) 24%, transparent), transparent 65%), #0A0A0B'
+    ];
+    const en = lang === 'en';
+    return {
+      t,
+      showMetrics: this.props.showMetrics ?? true,
+      showSampleCase: this.props.showSampleCase ?? true,
+      stats: t.stats,
+      pains: t.pains,
+      agentsAll: Component.AGENT_GROUPS.flat().map((g) => g.items).flat().map((n) => this.agentName(n)),
+      services: t.services.map((s, i) => ({ ...s, bg: bgs[i], anim: ['automation', 'agents', 'integration', 'strategy'][i], pageHref: Component.SERVICE_PAGES[i], open: (e) => { e.preventDefault(); this.setState({ open: i }); } })),
+      modalOpen: this.state.open != null,
+      modalTitle: this.state.open != null ? t.services[this.state.open].title : '',
+      modalPromise: this.state.open != null ? t.services[this.state.open].promise : '',
+      modalGroups: this.state.open != null ? Component.AGENT_GROUPS[this.state.open].map((g) => ({ label: g.label[lang] || g.label.en, items: g.items.map((n) => this.agentName(n)) })) : [],
+      modalHasPage: this.state.open != null && !!Component.SERVICE_PAGES[this.state.open],
+      modalPageHref: this.state.open != null ? (Component.SERVICE_PAGES[this.state.open] || '#') : '#',
+      modalNote: this.state.open === 3,
+      modalNoteText: Component.STRATEGY_NOTE[lang] || Component.STRATEGY_NOTE.en,
+      closeModal: () => this.setState({ open: null }),
+      menuOpen: !!this.state.menuOpen,
+      toggleMenu: () => this.setState((s) => ({ menuOpen: !s.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      stopProp: (e) => e.stopPropagation(),
+      stepsFull: t.steps.map((s, i) => ({ ...s, n: nums[i], angle: angles[i] })),
+      reasons: t.reasons.map((r, i) => ({ ...r, n: nums[i] })),
+      setEn: () => this.setLang('en'),
+      setEs: () => this.setLang('es'),
+      enBg: en ? 'linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1))' : 'transparent',
+      esBg: en ? 'transparent' : 'linear-gradient(135deg, var(--a1, #8B5CF6), var(--a2, #6366F1))',
+      enColor: en ? '#fff' : '#A1A1AA',
+      esColor: en ? '#A1A1AA' : '#fff'
+    };
+  }
+}
+</script>
+</body>
+</html>

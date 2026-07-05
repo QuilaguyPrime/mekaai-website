@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Article — Meka AI Insights</title>
+  <link rel="icon" href="assets/meka-ai-simbolo.svg">
+  <meta name="description" content="Practical writing on automation, AI agents, and enterprise AI from Meka AI.">
+  <meta property="og:title" content="Meka AI Insights">
+  <meta property="og:description" content="Practical writing on automation, AI agents, and enterprise AI.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","publisher":{"@type":"Organization","name":"Meka AI"},"headline":"Meka AI Insights — sample article"}</script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #0A0A0B; }
+    body { font-family: 'Space Grotesk', 'Helvetica Neue', sans-serif; animation: mkPageIn .45s ease; }
+    ::selection { background: rgba(139,92,246,.35); }
+    a:focus-visible, button:focus-visible { outline: 2px solid #8B5CF6; outline-offset: 2px; border-radius: 4px; }
+    @keyframes mkPageIn { from { opacity: 0; } to { opacity: 1; } }
+    [data-hide-mobile-art] { display: inline-flex; }
+    @media (max-width: 860px) { [data-hide-mobile-art] { display: none !important; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+</helmet>
+
+<div style="background: #0A0A0B; color: #F5F5F7; min-height: 100vh; overflow-x: clip;" data-screen-label="Article">
+
+  <nav style="position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: rgba(10,10,11,.72); border-bottom: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+      <a href="Meka AI - Home.dc.html" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="145" height="37" style="display: block; height: 34px; width: auto;">
+      </a>
+      <div style="display: flex; align-items: center; gap: 18px;">
+        <a data-hide-mobile-art href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none; font-size: 14.5px; font-weight: 500;" style-hover="color: #F5F5F7;">{{ t.backInsights }}</a>
+        <div style="display: flex; align-items: center; height: 34px; border-radius: 999px; border: 1px solid rgba(245,245,247,.14); padding: 3px; gap: 2px;">
+          <button onClick="{{ setEn }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ enBg }}; color: {{ enColor }};">EN</button>
+          <button onClick="{{ setEs }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ esBg }}; color: {{ esColor }};">ES</button>
+        </div>
+        <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 10px; background: linear-gradient(135deg, #8B5CF6, #6366F1); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;" style-hover="filter: brightness(1.12);">{{ t.bookCall }}</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ARTICLE HEADER -->
+  <header style="position: relative; overflow: clip;">
+    <div style="position: absolute; inset: -10% -5%; pointer-events: none; background: radial-gradient(46% 40% at 76% 12%, rgba(139,92,246,.16), transparent 65%);"></div>
+    <div style="position: relative; max-width: 760px; margin: 0 auto; padding: 80px 32px 40px; display: flex; flex-direction: column; gap: 18px;">
+      <div style="display: inline-flex; align-self: flex-start; padding: 5px 13px; border-radius: 999px; border: 1px solid rgba(245,245,247,.15); font-size: 11px; font-weight: 600; letter-spacing: .14em; color: #A1A1AA; text-transform: uppercase;">{{ t.sampleBadge }}</div>
+      <div style="display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;">
+        <span style="color: #8B5CF6;">{{ art.cat }}</span>
+        <span style="color: #52525B;">·</span>
+        <span style="color: #71717A;">{{ art.read }}</span>
+        <span style="color: #52525B;">·</span>
+        <span style="color: #71717A;">{{ art.date }}</span>
+      </div>
+      <h1 style="margin: 0; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.12; letter-spacing: -0.028em; font-weight: 700; text-wrap: pretty;">{{ art.title }}</h1>
+      <div style="font-size: 14px; color: #71717A;">{{ t.byline }}</div>
+    </div>
+  </header>
+
+  <!-- FEATURED VISUAL -->
+  <div style="max-width: 900px; margin: 0 auto; padding: 8px 32px 0;">
+    <div style="aspect-ratio: 16/7; border-radius: 20px; border: 1px solid rgba(245,245,247,.08); background: {{ art.bg }}; position: relative; overflow: hidden;">
+      <div style="position: absolute; inset: 0; background-image: linear-gradient(rgba(245,245,247,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(245,245,247,.025) 1px, transparent 1px); background-size: 40px 40px;"></div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <article style="max-width: 720px; margin: 0 auto; padding: 48px 32px 24px; display: flex; flex-direction: column; gap: 22px;">
+    <sc-for list="{{ art.body }}" as="b" hint-placeholder-count="6">
+      <sc-if value="{{ b.isH }}" hint-placeholder-val="{{ false }}">
+        <h2 style="margin: 18px 0 0; font-size: 24px; font-weight: 600; letter-spacing: -0.015em;">{{ b.text }}</h2>
+      </sc-if>
+      <sc-if value="{{ b.isP }}" hint-placeholder-val="{{ true }}">
+        <p style="margin: 0; font-size: 16.5px; line-height: 1.8; color: #C6C6CC; text-wrap: pretty;">{{ b.text }}</p>
+      </sc-if>
+      <sc-if value="{{ b.isQ }}" hint-placeholder-val="{{ false }}">
+        <blockquote style="margin: 8px 0; padding: 20px 26px; border-radius: 14px; background: #141417; border: 1px solid rgba(139,92,246,.25); font-size: 18px; line-height: 1.6; font-weight: 500; color: #F5F5F7;">{{ b.text }}</blockquote>
+      </sc-if>
+    </sc-for>
+  </article>
+
+  <!-- RELATED -->
+  <section style="max-width: 900px; margin: 0 auto; padding: 56px 32px 0;">
+    <div style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #71717A; text-transform: uppercase; margin-bottom: 18px;">{{ t.related }}</div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+      <sc-for list="{{ related }}" as="r" hint-placeholder-count="2">
+        <a href="{{ r.href }}" style="padding: 22px 24px; border-radius: 16px; background: #141417; border: 1px solid rgba(245,245,247,.07); text-decoration: none; color: #F5F5F7; display: flex; flex-direction: column; gap: 8px; transition: border-color .3s, transform .3s;" style-hover="border-color: rgba(139,92,246,.4); transform: translateY(-2px);">
+          <div style="font-size: 11.5px; font-weight: 600; letter-spacing: .12em; color: #8B5CF6; text-transform: uppercase;">{{ r.cat }}</div>
+          <div style="font-size: 16.5px; font-weight: 600; line-height: 1.35;">{{ r.title }}</div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="max-width: 900px; margin: 0 auto; padding: 64px 32px 104px;">
+    <div style="border-radius: 24px; position: relative; overflow: hidden; background: linear-gradient(135deg, #8B5CF6, #6366F1); padding: 48px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px;">
+      <h2 style="position: relative; margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -0.02em; font-weight: 700; color: #fff; max-width: 26ch;">{{ t.ctaTitle }}</h2>
+      <a href="Meka AI - Contact.dc.html" style="position: relative; margin-top: 6px; display: inline-flex; align-items: center; height: 48px; padding: 0 26px; border-radius: 11px; background: #0A0A0B; color: #F5F5F7; font-size: 14.5px; font-weight: 600; text-decoration: none;" style-hover="transform: translateY(-1px);">{{ t.bookCall }}</a>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 34px; display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+        <a href="Meka AI - Home.dc.html"><img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="112" height="29" style="display: block; height: 28px; width: auto;"></a>
+        <div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 14px; font-weight: 500;">
+        <a href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fHome }}</a>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+        <a href="Meka AI - Contact.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fContact }}</a>
+        <a href="Meka AI - Legal.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Legal</a>
+      </div>
+      </div>
+      <div style="font-size: 13px; color: #52525B;">{{ t.copyright }}</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = {
+    lang: (() => { try { return localStorage.getItem('meka-lang') || 'en'; } catch (e) { return 'en'; } })(),
+    idx: (() => { try { const m = (location.hash || '').match(/a(\d)/); return m ? Math.min(2, +m[1]) : 0; } catch (e) { return 0; } })()
+  };
+
+  static ARTICLES = {
+    en: [
+      {
+        cat: 'AI Agents', read: '6 min read', date: 'Sample',
+        title: 'AI agents vs. chatbots: the difference that moves your P&L',
+        body: [
+          { p: 'This is a sample article demonstrating the reading layout. Replace with a real post before publishing.' },
+          { p: 'A traditional chatbot follows a script: it matches your question to an answer and stops there. An AI agent understands context, decides what to do, and takes action across your systems.' },
+          { h: 'Where the difference shows up' },
+          { p: 'The gap appears in three places: cost per interaction, speed of resolution, and revenue captured outside business hours. An agent that resolves a ticket end-to-end — not just deflects it — changes the economics of your support operation.' },
+          { q: 'A chatbot answers. An agent acts. That single difference is where the ROI lives.' },
+          { h: 'How to evaluate it for your business' },
+          { p: 'Start with one task that is high-volume, rule-heavy, and painful to staff. Quantify what it costs today. Then pilot an agent with human-in-the-loop approval on sensitive actions, and measure resolution rate against that baseline.' }
+        ]
+      },
+      {
+        cat: 'Automation', read: '8 min read', date: 'Sample',
+        title: 'How to pick your first process to automate',
+        body: [
+          { p: 'This is a sample article demonstrating the reading layout. Replace with a real post before publishing.' },
+          { p: 'The first automation sets the tone for everything after it. Pick well and you get momentum, budget, and believers. Pick badly and AI becomes "that thing we tried".' },
+          { h: 'The audit framework' },
+          { p: 'Score every candidate process on four axes: volume (how often it runs), cost (hours × people), error rate (what mistakes cost), and stability (how often the process changes). The winner is high on the first three and low on the last.' },
+          { q: 'Your first automation should be boring, frequent, and expensive — not impressive.' },
+          { h: 'What to avoid' },
+          { p: 'Avoid processes that are politically sensitive, poorly documented, or mid-reorganization. Automation amplifies whatever exists — including chaos.' }
+        ]
+      },
+      {
+        cat: 'Strategy', read: '5 min read', date: 'Sample',
+        title: 'Why most AI projects fail before the first line of code',
+        body: [
+          { p: 'This is a sample article demonstrating the reading layout. Replace with a real post before publishing.' },
+          { p: 'Post-mortems of failed AI initiatives almost always point to the same root cause: the wrong project was chosen. Not the wrong model, not the wrong vendor — the wrong problem.' },
+          { h: 'The choice is the strategy' },
+          { p: 'Feasibility and ROI can be estimated before any build. A project with unclear data access, no process owner, or unquantified value should not pass the gate — no matter how exciting the demo looks.' },
+          { q: 'Failed AI projects rarely fail in the build. They fail in the choice of what to build.' },
+          { h: 'A simple gate' },
+          { p: 'Before funding anything, demand three numbers: current cost of the process, expected reduction, and time to production. If nobody can produce them, fund the analysis first — it is cheaper than the false start.' }
+        ]
+      }
+    ],
+    es: [
+      {
+        cat: 'Agentes de IA', read: '6 min de lectura', date: 'Ejemplo',
+        title: 'Agentes de IA vs. chatbots: la diferencia que mueve tu P&L',
+        body: [
+          { p: 'Este es un artículo de ejemplo que demuestra la plantilla de lectura. Reemplazar con un post real antes de publicar.' },
+          { p: 'Un chatbot tradicional sigue un guion: empareja tu pregunta con una respuesta y ahí se queda. Un agente de IA entiende el contexto, decide qué hacer y actúa sobre tus sistemas.' },
+          { h: 'Dónde se nota la diferencia' },
+          { p: 'La brecha aparece en tres lugares: costo por interacción, velocidad de resolución e ingresos capturados fuera del horario laboral. Un agente que resuelve un ticket de punta a punta — no que solo lo desvía — cambia la economía de tu operación de soporte.' },
+          { q: 'Un chatbot responde. Un agente actúa. En esa única diferencia vive el ROI.' },
+          { h: 'Cómo evaluarlo para tu negocio' },
+          { p: 'Empieza con una tarea de alto volumen, llena de reglas y difícil de staffear. Cuantifica lo que cuesta hoy. Luego pilotea un agente con aprobación humana en acciones sensibles y mide la tasa de resolución contra esa línea base.' }
+        ]
+      },
+      {
+        cat: 'Automatización', read: '8 min de lectura', date: 'Ejemplo',
+        title: 'Cómo elegir tu primer proceso para automatizar',
+        body: [
+          { p: 'Este es un artículo de ejemplo que demuestra la plantilla de lectura. Reemplazar con un post real antes de publicar.' },
+          { p: 'La primera automatización marca el tono de todo lo que viene después. Elige bien y ganas impulso, presupuesto y creyentes. Elige mal y la IA se convierte en "eso que probamos".' },
+          { h: 'El framework de auditoría' },
+          { p: 'Califica cada proceso candidato en cuatro ejes: volumen (con qué frecuencia corre), costo (horas × personas), tasa de error (lo que cuestan los errores) y estabilidad (con qué frecuencia cambia el proceso). El ganador es alto en los tres primeros y bajo en el último.' },
+          { q: 'Tu primera automatización debe ser aburrida, frecuente y cara — no impresionante.' },
+          { h: 'Qué evitar' },
+          { p: 'Evita procesos políticamente sensibles, mal documentados o en plena reorganización. La automatización amplifica lo que existe — incluido el caos.' }
+        ]
+      },
+      {
+        cat: 'Estrategia', read: '5 min de lectura', date: 'Ejemplo',
+        title: 'Por qué la mayoría de proyectos de IA fracasan antes de la primera línea de código',
+        body: [
+          { p: 'Este es un artículo de ejemplo que demuestra la plantilla de lectura. Reemplazar con un post real antes de publicar.' },
+          { p: 'Los post-mortems de iniciativas de IA fallidas casi siempre apuntan a la misma causa raíz: se eligió el proyecto equivocado. No el modelo equivocado, ni el proveedor equivocado — el problema equivocado.' },
+          { h: 'La elección es la estrategia' },
+          { p: 'La viabilidad y el ROI se pueden estimar antes de construir nada. Un proyecto con acceso a datos incierto, sin dueño de proceso o con valor sin cuantificar no debería pasar la puerta — por muy emocionante que se vea el demo.' },
+          { q: 'Los proyectos de IA rara vez fallan en la construcción. Fallan en la elección de qué construir.' },
+          { h: 'Una puerta simple' },
+          { p: 'Antes de financiar cualquier cosa, exige tres números: costo actual del proceso, reducción esperada y tiempo a producción. Si nadie puede producirlos, financia primero el análisis — es más barato que el falso comienzo.' }
+        ]
+      }
+    ]
+  };
+
+  static I18N = {
+    en: { backInsights: '← Insights', bookCall: 'Book a Call', byline: 'By the Meka AI team', sampleBadge: 'Sample article — template', related: 'Related articles', ctaTitle: 'Want this working inside your business?', fHome: 'Home', fContact: 'Contact', copyright: '© 2026 Meka AI · Colombia — Serving clients worldwide.' },
+    es: { backInsights: '← Insights', bookCall: 'Agenda una llamada', byline: 'Por el equipo de Meka AI', sampleBadge: 'Artículo de ejemplo — plantilla', related: 'Artículos relacionados', ctaTitle: '¿Quieres esto funcionando dentro de tu negocio?', fHome: 'Inicio', fContact: 'Contacto', copyright: '© 2026 Meka AI · Colombia — Clientes en todo el mundo.' }
+  };
+
+  setLang(lang) {
+    try { localStorage.setItem('meka-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+  }
+
+  componentDidMount() {
+    document.documentElement.lang = this.state.lang;
+    this._onHash = () => {
+      const m = (location.hash || '').match(/a(\d)/);
+      this.setState({ idx: m ? Math.min(2, +m[1]) : 0 });
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener('hashchange', this._onHash);
+  }
+
+  componentWillUnmount() { window.removeEventListener('hashchange', this._onHash); }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = Component.I18N[lang] || Component.I18N.en;
+    const arts = Component.ARTICLES[lang] || Component.ARTICLES.en;
+    const en = lang === 'en';
+    const i = this.state.idx;
+    const bgs = [
+      'radial-gradient(70% 65% at 30% 30%, rgba(139,92,246,.26), transparent 65%), #0A0A0B',
+      'radial-gradient(60% 60% at 70% 35%, rgba(99,102,241,.26), transparent 65%), #0A0A0B',
+      'radial-gradient(65% 60% at 50% 75%, rgba(139,92,246,.22), transparent 65%), #0A0A0B'
+    ];
+    const a = arts[i];
+    return {
+      t,
+      art: {
+        cat: a.cat, read: a.read, date: a.date, title: a.title, bg: bgs[i],
+        body: a.body.map((b) => ({ isH: !!b.h, isP: !!b.p, isQ: !!b.q, text: b.h || b.p || b.q }))
+      },
+      related: [0, 1, 2].filter((k) => k !== i).map((k) => ({
+        href: 'Meka AI - Article.dc.html#a' + k,
+        cat: arts[k].cat, title: arts[k].title
+      })),
+      setEn: () => this.setLang('en'),
+      setEs: () => this.setLang('es'),
+      enBg: en ? 'linear-gradient(135deg, #8B5CF6, #6366F1)' : 'transparent',
+      esBg: en ? 'transparent' : 'linear-gradient(135deg, #8B5CF6, #6366F1)',
+      enColor: en ? '#fff' : '#A1A1AA',
+      esColor: en ? '#A1A1AA' : '#fff'
+    };
+  }
+}
+</script>
+</body>
+</html>

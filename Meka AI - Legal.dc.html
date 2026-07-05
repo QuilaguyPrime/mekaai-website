@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Legal — Meka AI</title>
+  <meta name="description" content="Privacy policy, cookie policy, and terms of use for Meka AI.">
+  <meta property="og:title" content="Legal — Meka AI">
+  <meta property="og:description" content="Privacy policy, cookie policy, and terms of use for Meka AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/meka-ai-simbolo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #0A0A0B; }
+    body { font-family: 'Space Grotesk', 'Helvetica Neue', sans-serif; }
+    ::selection { background: rgba(139,92,246,.35); }
+
+    /* responsive overrides (inline-style attribute matching) */
+    @media (max-width: 980px) {
+      [style*="grid-template-columns: repeat(4, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: repeat(5, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"] { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 860px) {
+      [style*="grid-template-columns: 1.15fr 1fr"], [style*="grid-template-columns: 1.1fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.2fr"], [style*="grid-template-columns: 1.25fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.3fr"] { grid-template-columns: 1fr !important; }
+      [data-nav-links] { display: none !important; }
+    }
+    @media (max-width: 640px) {
+      [style*="grid-template-columns: repeat(3, 1fr)"], [style*="grid-template-columns: repeat(2, 1fr)"],
+      [style*="grid-template-columns: repeat(4, 1fr)"], [style*="grid-template-columns: repeat(5, 1fr)"],
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"], [style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: 1fr !important; }
+      [style*="padding: 72px 48px"], [style*="padding: 80px 48px"] { padding-left: 24px !important; padding-right: 24px !important; }
+      [style*="padding: 56px 48px"], [style*="padding: 40px"] { padding-left: 24px !important; padding-right: 24px !important; }
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #8B5CF6; outline-offset: 2px; border-radius: 4px; }
+    @keyframes mkPageIn { from { opacity: 0; } to { opacity: 1; } }
+    body { animation: mkPageIn .45s ease; }
+    [data-burger] { display: none; }
+    @media (max-width: 860px) {
+      [data-burger] { display: flex !important; }
+      [data-hide-mobile] { display: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meka AI","description":"Enterprise AI automation agency — automations and autonomous agents with measurable ROI.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"CO"},"knowsLanguage":["en","es"]}</script>
+</helmet>
+
+<div style="background: #0A0A0B; color: #F5F5F7; min-height: 100vh; overflow-x: clip;" data-screen-label="Legal">
+
+  <nav style="position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: rgba(10,10,11,.72); border-bottom: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+      <a href="Meka AI - Home.dc.html" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="145" height="37" style="display: block; height: 34px; width: auto;">
+      </a>
+      <div style="display: flex; align-items: center; gap: 18px;">
+        <a data-hide-mobile href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none; font-size: 14.5px; font-weight: 500;" style-hover="color: #F5F5F7;">{{ t.backHome }}</a>
+        <div style="display: flex; align-items: center; height: 34px; border-radius: 999px; border: 1px solid rgba(245,245,247,.14); padding: 3px; gap: 2px;">
+          <button onClick="{{ setEn }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ enBg }}; color: {{ enColor }};">EN</button>
+          <button onClick="{{ setEs }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ esBg }}; color: {{ esColor }};">ES</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header style="max-width: 900px; margin: 0 auto; padding: 88px 32px 40px; display: flex; flex-direction: column; gap: 20px;">
+    <div style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.eyebrow }}</span></div>
+    <h1 style="margin: 0; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.06; letter-spacing: -0.03em; font-weight: 700;">{{ t.title }}</h1>
+    <div style="border-radius: 14px; border: 1px dashed rgba(245,245,247,.18); background: #0F0F11; padding: 18px 22px; font-size: 13.5px; line-height: 1.6; color: #A1A1AA; font-family: monospace;">{{ t.disclaimer }}</div>
+  </header>
+
+  <!-- TABS -->
+  <section style="max-width: 900px; margin: 0 auto; padding: 12px 32px 112px;">
+    <div style="display: flex; gap: 8px; margin-bottom: 32px;">
+      <sc-for list="{{ tabs }}" as="tab" hint-placeholder-count="3">
+        <button onClick="{{ tab.select }}" style="height: 42px; padding: 0 22px; border-radius: 999px; border: 1px solid {{ tab.border }}; background: {{ tab.bg }}; color: {{ tab.color }}; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer;">{{ tab.label }}</button>
+      </sc-for>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 28px;">
+      <sc-for list="{{ sections }}" as="s" hint-placeholder-count="4">
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <h2 style="margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -0.01em;">{{ s.h }}</h2>
+          <p style="margin: 0; font-size: 15px; line-height: 1.75; color: #A1A1AA; text-wrap: pretty;">{{ s.p }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 34px; display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+        <a href="Meka AI - Home.dc.html"><img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="112" height="29" style="display: block; height: 28px; width: auto;"></a>
+        <div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 14px; font-weight: 500;">
+        <a href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fHome }}</a>
+        <a href="Meka AI - Work.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fWork }}</a>
+        <a href="Meka AI - About.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fAbout }}</a>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+        <a href="Meka AI - Contact.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fContact }}</a>
+        <a href="Meka AI - Legal.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Legal</a>
+      </div>
+      </div>
+      <div style="font-size: 13px; color: #52525B;">{{ t.copyright }}</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = {
+    lang: (() => { try { return localStorage.getItem('meka-lang') || 'en'; } catch (e) { return 'en'; } })(),
+    tab: (() => { try { return (location.hash || '').replace('#', '') || 'privacy'; } catch (e) { return 'privacy'; } })()
+  };
+
+  static I18N = {
+    en: {
+      backHome: '← Home', fHome: 'Home', fWork: 'Work', fAbout: 'About', fContact: 'Contact',
+      eyebrow: 'Legal',
+      title: 'Privacy, cookies & terms.',
+      disclaimer: '⟨Placeholder legal text — replace with final wording reviewed by counsel. Must comply with Colombia\u2019s Ley 1581/2012 (data protection) and GDPR for EU traffic.⟩',
+      tabs: { privacy: 'Privacy', cookies: 'Cookies', terms: 'Terms' },
+      copyright: '© 2026 Meka AI · Colombia — Serving clients worldwide.',
+      content: {
+        privacy: [
+          { h: 'What we collect', p: 'Contact details you submit through our forms (name, company, work email, role) and basic analytics data. ⟨Detail final data inventory here.⟩' },
+          { h: 'How we use it', p: 'To respond to your inquiry, schedule calls, and improve the site. We do not sell personal data. ⟨Confirm final purposes.⟩' },
+          { h: 'Your rights', p: 'Under Ley 1581/2012 and GDPR you may access, correct, or delete your data. Contact ⟨hello@mekaai.com⟩ to exercise these rights.' },
+          { h: 'Retention & security', p: 'Data is kept only as long as needed for the purposes above, with access controls and encryption. ⟨Specify retention periods.⟩' }
+        ],
+        cookies: [
+          { h: 'What cookies we use', p: 'Strictly necessary cookies (language preference) and, with your consent, privacy-friendly analytics. ⟨List final cookies here.⟩' },
+          { h: 'Managing cookies', p: 'You can withdraw consent at any time from the cookie banner or your browser settings.' }
+        ],
+        terms: [
+          { h: 'Use of this site', p: 'Content is provided for information only and does not constitute professional advice. ⟨Replace with final terms.⟩' },
+          { h: 'Intellectual property', p: 'The Meka AI brand, logo, and site content are property of Meka AI. ⟨Confirm entity name.⟩' },
+          { h: 'Liability', p: '⟨Limitation-of-liability wording to be provided by counsel.⟩' },
+          { h: 'Governing law', p: 'These terms are governed by the laws of Colombia. ⟨Confirm jurisdiction.⟩' }
+        ]
+      }
+    },
+    es: {
+      backHome: '← Inicio', fHome: 'Inicio', fWork: 'Casos', fAbout: 'Nosotros', fContact: 'Contacto',
+      eyebrow: 'Legal',
+      title: 'Privacidad, cookies y términos.',
+      disclaimer: '⟨Texto legal de relleno — reemplazar con la redacción final revisada por un abogado. Debe cumplir la Ley 1581/2012 de Colombia (protección de datos) y el GDPR para tráfico de la UE.⟩',
+      tabs: { privacy: 'Privacidad', cookies: 'Cookies', terms: 'Términos' },
+      copyright: '© 2026 Meka AI · Colombia — Clientes en todo el mundo.',
+      content: {
+        privacy: [
+          { h: 'Qué recopilamos', p: 'Datos de contacto que envías en nuestros formularios (nombre, empresa, email de trabajo, cargo) y analítica básica. ⟨Detallar inventario final de datos.⟩' },
+          { h: 'Cómo los usamos', p: 'Para responder tu consulta, agendar llamadas y mejorar el sitio. No vendemos datos personales. ⟨Confirmar propósitos finales.⟩' },
+          { h: 'Tus derechos', p: 'Bajo la Ley 1581/2012 y el GDPR puedes acceder, corregir o eliminar tus datos. Escribe a ⟨hello@mekaai.com⟩ para ejercerlos.' },
+          { h: 'Retención y seguridad', p: 'Los datos se conservan solo el tiempo necesario para los fines anteriores, con controles de acceso y cifrado. ⟨Especificar períodos de retención.⟩' }
+        ],
+        cookies: [
+          { h: 'Qué cookies usamos', p: 'Cookies estrictamente necesarias (preferencia de idioma) y, con tu consentimiento, analítica respetuosa con la privacidad. ⟨Listar cookies finales.⟩' },
+          { h: 'Gestión de cookies', p: 'Puedes retirar el consentimiento en cualquier momento desde el banner de cookies o tu navegador.' }
+        ],
+        terms: [
+          { h: 'Uso de este sitio', p: 'El contenido es solo informativo y no constituye asesoría profesional. ⟨Reemplazar con términos finales.⟩' },
+          { h: 'Propiedad intelectual', p: 'La marca Meka AI, el logo y el contenido del sitio son propiedad de Meka AI. ⟨Confirmar razón social.⟩' },
+          { h: 'Responsabilidad', p: '⟨Redacción de limitación de responsabilidad a cargo del abogado.⟩' },
+          { h: 'Ley aplicable', p: 'Estos términos se rigen por las leyes de Colombia. ⟨Confirmar jurisdicción.⟩' }
+        ]
+      }
+    }
+  };
+
+  setLang(lang) {
+    try { localStorage.setItem('meka-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+  }
+
+  componentDidMount() { document.documentElement.lang = this.state.lang; }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = Component.I18N[lang] || Component.I18N.en;
+    const en = lang === 'en';
+    const keys = ['privacy', 'cookies', 'terms'];
+    const active = keys.includes(this.state.tab) ? this.state.tab : 'privacy';
+    return {
+      t,
+      tabs: keys.map((k) => ({
+        label: t.tabs[k],
+        select: () => { try { history.replaceState(null, '', '#' + k); } catch (e) {} this.setState({ tab: k }); },
+        bg: k === active ? 'linear-gradient(135deg, #8B5CF6, #6366F1)' : 'transparent',
+        border: k === active ? 'transparent' : 'rgba(245,245,247,.16)',
+        color: k === active ? '#fff' : '#A1A1AA'
+      })),
+      sections: t.content[active],
+      setEn: () => this.setLang('en'),
+      setEs: () => this.setLang('es'),
+      enBg: en ? 'linear-gradient(135deg, #8B5CF6, #6366F1)' : 'transparent',
+      esBg: en ? 'transparent' : 'linear-gradient(135deg, #8B5CF6, #6366F1)',
+      enColor: en ? '#fff' : '#A1A1AA',
+      esColor: en ? '#A1A1AA' : '#fff'
+    };
+  }
+}
+</script>
+</body>
+</html>

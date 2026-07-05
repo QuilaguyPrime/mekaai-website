@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Work — Meka AI</title>
+  <meta name="description" content="Real engagements with real numbers. Case studies from Meka AI, published as clients approve them.">
+  <meta property="og:title" content="Work — Meka AI">
+  <meta property="og:description" content="Real engagements with real numbers. Case studies from Meka AI, published as clients approve them.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/meka-ai-simbolo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #0A0A0B; }
+    body { font-family: 'Space Grotesk', 'Helvetica Neue', sans-serif; }
+    ::selection { background: rgba(139,92,246,.35); }
+    @keyframes mkBlob { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(6%,-8%) scale(1.15); } }
+
+    /* responsive overrides (inline-style attribute matching) */
+    @media (max-width: 980px) {
+      [style*="grid-template-columns: repeat(4, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: repeat(5, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"] { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 860px) {
+      [style*="grid-template-columns: 1.15fr 1fr"], [style*="grid-template-columns: 1.1fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.2fr"], [style*="grid-template-columns: 1.25fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.3fr"] { grid-template-columns: 1fr !important; }
+      [data-nav-links] { display: none !important; }
+    }
+    @media (max-width: 640px) {
+      [style*="grid-template-columns: repeat(3, 1fr)"], [style*="grid-template-columns: repeat(2, 1fr)"],
+      [style*="grid-template-columns: repeat(4, 1fr)"], [style*="grid-template-columns: repeat(5, 1fr)"],
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"], [style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: 1fr !important; }
+      [style*="padding: 72px 48px"], [style*="padding: 80px 48px"] { padding-left: 24px !important; padding-right: 24px !important; }
+      [style*="padding: 56px 48px"], [style*="padding: 40px"] { padding-left: 24px !important; padding-right: 24px !important; }
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #8B5CF6; outline-offset: 2px; border-radius: 4px; }
+    @keyframes mkPageIn { from { opacity: 0; } to { opacity: 1; } }
+    body { animation: mkPageIn .45s ease; }
+    [data-burger] { display: none; }
+    @media (max-width: 860px) {
+      [data-burger] { display: flex !important; }
+      [data-hide-mobile] { display: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meka AI","description":"Enterprise AI automation agency — automations and autonomous agents with measurable ROI.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"CO"},"knowsLanguage":["en","es"]}</script>
+</helmet>
+
+<div style="background: #0A0A0B; color: #F5F5F7; min-height: 100vh; overflow-x: clip;" data-screen-label="Work">
+
+  <nav style="position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: rgba(10,10,11,.72); border-bottom: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+      <a href="Meka AI - Home.dc.html" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="145" height="37" style="display: block; height: 34px; width: auto;">
+      </a>
+      <div style="display: flex; align-items: center; gap: 18px;">
+        <a data-hide-mobile href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none; font-size: 14.5px; font-weight: 500;" style-hover="color: #F5F5F7;">{{ t.backHome }}</a>
+        <div style="display: flex; align-items: center; height: 34px; border-radius: 999px; border: 1px solid rgba(245,245,247,.14); padding: 3px; gap: 2px;">
+          <button onClick="{{ setEn }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ enBg }}; color: {{ enColor }};">EN</button>
+          <button onClick="{{ setEs }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ esBg }}; color: {{ esColor }};">ES</button>
+        </div>
+        <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 10px; background: linear-gradient(135deg, #8B5CF6, #6366F1); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;" style-hover="filter: brightness(1.12);">{{ t.bookCall }}</a>
+      </div>
+    </div>
+  </nav>
+
+  <header style="position: relative; overflow: clip;">
+    <div style="position: absolute; inset: -10% -5%; pointer-events: none; background: radial-gradient(46% 40% at 76% 12%, rgba(139,92,246,.16), transparent 65%);"></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 100px 32px 72px; display: flex; flex-direction: column; gap: 22px;">
+      <div data-reveal style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.eyebrow }}</span></div>
+      <h1 data-reveal style="margin: 0; font-size: clamp(2.6rem, 4.8vw, 4.4rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700; max-width: 18ch;">{{ t.h1a }}<span style="background: linear-gradient(110deg, #8B5CF6, #6366F1 60%, #A5B4FC); -webkit-background-clip: text; background-clip: text; color: transparent;">{{ t.h1b }}</span></h1>
+      <p data-reveal style="margin: 0; max-width: 58ch; font-size: 17.5px; line-height: 1.65; color: #A1A1AA; text-wrap: pretty;">{{ t.sub }}</p>
+    </div>
+  </header>
+
+  <!-- SAMPLE CASE (template, clearly labeled) -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 24px 32px 0;">
+    <div data-reveal style="display: inline-flex; padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(245,245,247,.15); font-size: 11px; font-weight: 600; letter-spacing: .14em; color: #A1A1AA; text-transform: uppercase; margin-bottom: 24px;">{{ t.sampleBadge }}</div>
+    <div data-reveal style="border-radius: 24px; overflow: hidden; border: 1px solid rgba(245,245,247,.08); background: #141417;">
+      <div style="padding: 56px 48px; display: flex; flex-direction: column; gap: 12px; background: radial-gradient(60% 100% at 20% 0%, rgba(139,92,246,.16), transparent 70%);">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #8B5CF6; text-transform: uppercase;">⟨{{ t.caseSector }}⟩</div>
+        <h2 style="margin: 0; font-size: clamp(1.7rem, 3vw, 2.5rem); letter-spacing: -0.025em; font-weight: 700; max-width: 26ch;">⟨{{ t.caseHeadline }}⟩</h2>
+      </div>
+      <div style="padding: 0 48px 48px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;">
+        <sc-for list="{{ glance }}" as="g" hint-placeholder-count="5">
+          <div style="padding: 18px 20px; border-radius: 14px; background: #0F0F11; border: 1px solid rgba(245,245,247,.07); display: flex; flex-direction: column; gap: 6px;">
+            <div style="font-size: 11px; font-weight: 600; letter-spacing: .14em; color: #71717A; text-transform: uppercase;">{{ g.label }}</div>
+            <div style="font-size: 14.5px; font-weight: 500; font-family: monospace; color: #D4D4D8;">⟨…⟩</div>
+          </div>
+        </sc-for>
+      </div>
+      <div style="padding: 0 48px 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px;">
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #8B5CF6; text-transform: uppercase;">{{ t.challengeLabel }}</div>
+          <div style="font-size: 15px; line-height: 1.7; color: #A1A1AA;">{{ t.challengeBody }}</div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #8B5CF6; text-transform: uppercase;">{{ t.solutionLabel }}</div>
+          <div style="font-size: 15px; line-height: 1.7; color: #A1A1AA;">{{ t.solutionBody }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NO CASES YET NOTE -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 0;">
+    <div data-reveal style="border-radius: 20px; border: 1px dashed rgba(245,245,247,.16); background: #0F0F11; padding: 36px 40px; text-align: center;">
+      <div style="font-size: 14px; color: #71717A; font-family: monospace;">{{ t.note }}</div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 104px 32px;">
+    <div data-reveal style="border-radius: 28px; position: relative; overflow: hidden; background: linear-gradient(135deg, #8B5CF6, #6366F1); padding: 72px 48px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px;">
+      <div style="position: absolute; inset: 0; background: radial-gradient(70% 90% at 50% 110%, rgba(10,10,11,.35), transparent 70%);"></div>
+      <div style="position: absolute; top: -30%; left: -10%; width: 55%; height: 90%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.16), transparent 65%); filter: blur(30px); animation: mkBlob 11s ease-in-out infinite; pointer-events: none;"></div>
+      <h2 style="position: relative; margin: 0; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700; color: #fff; max-width: 24ch;">{{ t.ctaTitle }}</h2>
+      <a href="Meka AI - Contact.dc.html" style="position: relative; margin-top: 8px; display: inline-flex; align-items: center; height: 52px; padding: 0 32px; border-radius: 12px; background: #0A0A0B; color: #F5F5F7; font-size: 15.5px; font-weight: 600; text-decoration: none;" style-hover="transform: translateY(-1px); box-shadow: 0 12px 32px rgba(0,0,0,.4);">{{ t.bookCall }}</a>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 34px; display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+        <a href="Meka AI - Home.dc.html"><img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="112" height="29" style="display: block; height: 28px; width: auto;"></a>
+        <div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 14px; font-weight: 500;">
+        <a href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fHome }}</a>
+        <a href="Meka AI - Work.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fWork }}</a>
+        <a href="Meka AI - About.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fAbout }}</a>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+        <a href="Meka AI - Contact.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fContact }}</a>
+        <a href="Meka AI - Legal.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Legal</a>
+      </div>
+      </div>
+      <div style="font-size: 13px; color: #52525B;">{{ t.copyright }}</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { lang: (() => { try { return localStorage.getItem('meka-lang') || 'en'; } catch (e) { return 'en'; } })() };
+
+  static I18N = {
+    en: {
+      backHome: '← Home', fHome: 'Home', fWork: 'Work', fAbout: 'About', fContact: 'Contact', bookCall: 'Book a Call',
+      eyebrow: 'Work',
+      h1a: 'Outcomes, ', h1b: 'not experiments.',
+      sub: 'Real engagements with real numbers. Case studies are published here as clients approve them.',
+      sampleBadge: 'Sample case study — template',
+      caseSector: 'Client · Sector',
+      caseHeadline: 'Headline metric — e.g. cut invoice processing time by X%',
+      glance: [
+        { label: 'Industry' }, { label: 'Company size' }, { label: 'Services' }, { label: 'Timeline' }, { label: 'Key results' }
+      ],
+      challengeLabel: 'Challenge',
+      challengeBody: 'Describe the operational pain in 3–4 sentences: what was manual, what it cost, why it mattered. Replace with real engagement details.',
+      solutionLabel: 'Solution',
+      solutionBody: 'Describe what was built: the automation or agents deployed, the systems integrated, the guardrails in place. Replace with real engagement details.',
+      note: '⟨This page is a template. Publish real cases only — never fabricate clients, metrics, or testimonials.⟩',
+      ctaTitle: 'Want to be our next case study?',
+      copyright: '© 2026 Meka AI · Colombia — Serving clients worldwide.'
+    },
+    es: {
+      backHome: '← Inicio', fHome: 'Inicio', fWork: 'Casos', fAbout: 'Nosotros', fContact: 'Contacto', bookCall: 'Agenda una llamada',
+      eyebrow: 'Casos',
+      h1a: 'Resultados, ', h1b: 'no experimentos.',
+      sub: 'Proyectos reales con números reales. Los casos se publican aquí a medida que los clientes los aprueban.',
+      sampleBadge: 'Caso de ejemplo — plantilla',
+      caseSector: 'Cliente · Sector',
+      caseHeadline: 'Métrica principal — ej. redujo el tiempo de facturación en X%',
+      glance: [
+        { label: 'Industria' }, { label: 'Tamaño' }, { label: 'Servicios' }, { label: 'Duración' }, { label: 'Resultados clave' }
+      ],
+      challengeLabel: 'El reto',
+      challengeBody: 'Describe el dolor operativo en 3–4 frases: qué era manual, cuánto costaba, por qué importaba. Reemplazar con detalles reales del proyecto.',
+      solutionLabel: 'La solución',
+      solutionBody: 'Describe lo construido: la automatización o agentes desplegados, los sistemas integrados, los guardrails. Reemplazar con detalles reales del proyecto.',
+      note: '⟨Esta página es una plantilla. Publica solo casos reales — nunca fabricar clientes, métricas ni testimonios.⟩',
+      ctaTitle: '¿Quieres ser nuestro próximo caso de éxito?',
+      copyright: '© 2026 Meka AI · Colombia — Clientes en todo el mundo.'
+    }
+  };
+
+  setLang(lang) {
+    try { localStorage.setItem('meka-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+  }
+
+  componentDidMount() {
+    document.documentElement.lang = this.state.lang;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('[data-reveal]').forEach((el, i) => {
+      el.style.opacity = '0'; el.style.transform = 'translateY(22px)';
+      el.style.transition = 'opacity .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's, transform .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's';
+      io.observe(el);
+    });
+    this._io = io;
+  }
+
+  componentWillUnmount() { if (this._io) this._io.disconnect(); }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = Component.I18N[lang] || Component.I18N.en;
+    const en = lang === 'en';
+    return {
+      t, glance: t.glance,
+      setEn: () => this.setLang('en'),
+      setEs: () => this.setLang('es'),
+      enBg: en ? 'linear-gradient(135deg, #8B5CF6, #6366F1)' : 'transparent',
+      esBg: en ? 'transparent' : 'linear-gradient(135deg, #8B5CF6, #6366F1)',
+      enColor: en ? '#fff' : '#A1A1AA',
+      esColor: en ? '#A1A1AA' : '#fff'
+    };
+  }
+}
+</script>
+</body>
+</html>

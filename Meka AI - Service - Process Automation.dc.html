@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Process Automation for Enterprises | Meka AI</title>
+  <meta name="description" content="We map, re-engineer, and automate your most inefficient operations end-to-end. Process automation for enterprises by Meka AI.">
+  <meta property="og:title" content="Process Automation for Enterprises | Meka AI">
+  <meta property="og:description" content="We map, re-engineer, and automate your most inefficient operations end-to-end. Process automation for enterprises by Meka AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <link rel="icon" href="assets/meka-ai-simbolo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #0A0A0B; }
+    body { font-family: 'Space Grotesk', 'Helvetica Neue', sans-serif; }
+    ::selection { background: rgba(139,92,246,.35); }
+    @keyframes mkPulse { 0%,100% { box-shadow: 0 8px 32px rgba(139,92,246,.30); } 50% { box-shadow: 0 10px 48px rgba(139,92,246,.55); } }
+    @keyframes mkBlob { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(6%,-8%) scale(1.15); } }
+
+    /* responsive overrides (inline-style attribute matching) */
+    @media (max-width: 980px) {
+      [style*="grid-template-columns: repeat(4, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: repeat(5, 1fr)"] { grid-template-columns: repeat(2, 1fr) !important; }
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"] { grid-template-columns: 1fr 1fr !important; }
+    }
+    @media (max-width: 860px) {
+      [style*="grid-template-columns: 1.15fr 1fr"], [style*="grid-template-columns: 1.1fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.2fr"], [style*="grid-template-columns: 1.25fr 1fr"],
+      [style*="grid-template-columns: 1fr 1.3fr"] { grid-template-columns: 1fr !important; }
+      [data-nav-links] { display: none !important; }
+    }
+    @media (max-width: 640px) {
+      [style*="grid-template-columns: repeat(3, 1fr)"], [style*="grid-template-columns: repeat(2, 1fr)"],
+      [style*="grid-template-columns: repeat(4, 1fr)"], [style*="grid-template-columns: repeat(5, 1fr)"],
+      [style*="grid-template-columns: 1.4fr 1fr 1fr 1fr"], [style*="grid-template-columns: 1fr 1fr"] { grid-template-columns: 1fr !important; }
+      [style*="padding: 72px 48px"], [style*="padding: 80px 48px"] { padding-left: 24px !important; padding-right: 24px !important; }
+      [style*="padding: 56px 48px"], [style*="padding: 40px"] { padding-left: 24px !important; padding-right: 24px !important; }
+    }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid #8B5CF6; outline-offset: 2px; border-radius: 4px; }
+    @keyframes mkPageIn { from { opacity: 0; } to { opacity: 1; } }
+    body { animation: mkPageIn .45s ease; }
+    [data-burger] { display: none; }
+    @media (max-width: 860px) {
+      [data-burger] { display: flex !important; }
+      [data-hide-mobile] { display: none !important; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Meka AI","description":"Enterprise AI automation agency — automations and autonomous agents with measurable ROI.","areaServed":"Worldwide","address":{"@type":"PostalAddress","addressCountry":"CO"},"knowsLanguage":["en","es"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Process Automation","provider":{"@type":"Organization","name":"Meka AI"},"areaServed":"Worldwide"}</script>
+</helmet>
+
+<div style="background: #0A0A0B; color: #F5F5F7; min-height: 100vh; overflow-x: clip;" data-screen-label="Service — Process Automation">
+
+  <!-- ============ NAV ============ -->
+  <nav style="position: sticky; top: 0; z-index: 50; backdrop-filter: blur(16px); background: rgba(10,10,11,.72); border-bottom: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
+      <a href="Meka AI - Home.dc.html" style="display: flex; align-items: center; text-decoration: none;">
+        <img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="145" height="37" style="display: block; height: 34px; width: auto;">
+      </a>
+      <div style="display: flex; align-items: center; gap: 18px;">
+        <a data-hide-mobile href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none; font-size: 14.5px; font-weight: 500;" style-hover="color: #F5F5F7;">{{ t.backHome }}</a>
+        <div style="display: flex; align-items: center; height: 34px; border-radius: 999px; border: 1px solid rgba(245,245,247,.14); padding: 3px; gap: 2px;">
+          <button onClick="{{ setEn }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ enBg }}; color: {{ enColor }};">EN</button>
+          <button onClick="{{ setEs }}" style="border: none; cursor: pointer; height: 28px; padding: 0 12px; border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; background: {{ esBg }}; color: {{ esColor }};">ES</button>
+        </div>
+        <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 10px; background: linear-gradient(135deg, #8B5CF6, #6366F1); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;" style-hover="filter: brightness(1.12);">{{ t.bookCall }}</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header style="position: relative; overflow: clip;">
+    <div style="position: absolute; inset: -10% -5%; pointer-events: none; background: radial-gradient(48% 42% at 78% 10%, rgba(139,92,246,.17), transparent 65%), radial-gradient(38% 34% at 12% 95%, rgba(99,102,241,.1), transparent 62%);"></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px 88px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center;">
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <div data-reveal style="display: flex; align-items: center; gap: 14px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.eyebrow }}</span></div>
+        <h1 data-reveal style="margin: 0; font-size: clamp(2.6rem, 4.6vw, 4.2rem); line-height: 1.05; letter-spacing: -0.03em; font-weight: 700;">{{ t.h1a }}<span style="background: linear-gradient(110deg, #8B5CF6, #6366F1 60%, #A5B4FC); -webkit-background-clip: text; background-clip: text; color: transparent;">{{ t.h1b }}</span></h1>
+        <p data-reveal style="margin: 0; max-width: 56ch; font-size: 17px; line-height: 1.65; color: #A1A1AA; text-wrap: pretty;">{{ t.sub }}</p>
+        <div data-reveal style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 4px;">
+          <a href="Meka AI - Contact.dc.html" style="display: inline-flex; align-items: center; height: 50px; padding: 0 28px; border-radius: 12px; background: linear-gradient(135deg, #8B5CF6, #6366F1); color: #fff; font-size: 15.5px; font-weight: 600; text-decoration: none; animation: mkPulse 3.4s ease-in-out infinite;" style-hover="filter: brightness(1.12); transform: translateY(-1px);">{{ t.bookCall }}</a>
+          <a href="#how" style="display: inline-flex; align-items: center; height: 50px; padding: 0 28px; border-radius: 12px; border: 1px solid rgba(245,245,247,.18); color: #F5F5F7; font-size: 15.5px; font-weight: 500; text-decoration: none;" style-hover="border-color: rgba(245,245,247,.4); background: rgba(245,245,247,.04);">{{ t.seeHow }}</a>
+        </div>
+      </div>
+      <div data-reveal data-parallax style="aspect-ratio: 4/3.4; border-radius: 20px; border: 1px solid rgba(245,245,247,.08); position: relative; overflow: hidden; background: radial-gradient(70% 65% at 30% 30%, rgba(139,92,246,.24), transparent 65%), #111113; will-change: transform;">
+        <canvas data-svc-canvas style="position: absolute; inset: 0; width: 100%; height: 100%;"></canvas>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ WHAT IT IS ============ -->
+  <section style="background: #111113; border-top: 1px solid rgba(245,245,247,.06); border-bottom: 1px solid rgba(245,245,247,.06);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: start;">
+      <h2 data-reveal style="margin: 0; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.12; letter-spacing: -0.025em; font-weight: 700;">{{ t.whatTitle }}</h2>
+      <p data-reveal style="margin: 0; font-size: 17.5px; line-height: 1.75; color: #A1A1AA; text-wrap: pretty;">{{ t.whatBody }}</p>
+    </div>
+  </section>
+
+  <!-- ============ DELIVERABLES ============ -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 0;">
+    <div data-reveal style="display: flex; align-items: center; gap: 14px; margin-bottom: 44px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.deliverEyebrow }}</span></div>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <sc-for list="{{ deliverables }}" as="d" hint-placeholder-count="5">
+        <div data-reveal style="padding: 26px 26px; border-radius: 16px; background: #141417; border: 1px solid rgba(245,245,247,.07); display: flex; align-items: center; gap: 16px; transition: border-color .3s, transform .35s cubic-bezier(0.16,1,0.3,1), box-shadow .35s;" style-hover="border-color: rgba(139,92,246,.45); transform: translateY(-3px); box-shadow: 0 12px 36px rgba(139,92,246,.14);">
+          <div style="width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, #8B5CF6, #6366F1);"></div>
+          <div style="font-size: 15.5px; font-weight: 500;">{{ d }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section id="how" style="max-width: 1240px; margin: 0 auto; padding: 112px 32px 0;">
+    <div data-reveal style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.howEyebrow }}</span></div>
+    <h2 data-reveal style="margin: 0 0 48px; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700;">{{ t.howTitle }}</h2>
+    <div data-progress-line style="height: 2px; border-radius: 2px; margin-bottom: 28px; background: linear-gradient(90deg, #8B5CF6, #6366F1); transform-origin: left; transform: scaleX(0); transition: transform .2s linear;"></div>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+      <sc-for list="{{ how }}" as="s" hint-placeholder-count="4">
+        <div data-reveal style="padding: 30px 26px; border-radius: 18px; background: #141417; border: 1px solid rgba(245,245,247,.07); display: flex; flex-direction: column; gap: 12px; transition: border-color .3s, transform .35s cubic-bezier(0.16,1,0.3,1), box-shadow .35s;" style-hover="border-color: rgba(139,92,246,.45); transform: translateY(-4px); box-shadow: 0 14px 40px rgba(139,92,246,.16);">
+          <div style="font-size: 13px; font-weight: 700; background: linear-gradient(135deg, #8B5CF6, #6366F1); -webkit-background-clip: text; background-clip: text; color: transparent;">{{ s.n }}</div>
+          <div style="font-size: 19px; font-weight: 600; letter-spacing: -0.01em;">{{ s.title }}</div>
+          <div style="font-size: 14.5px; line-height: 1.6; color: #A1A1AA;">{{ s.body }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ USE CASES ============ -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px 0;">
+    <div data-reveal style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.usesEyebrow }}</span></div>
+    <h2 data-reveal style="margin: 0 0 48px; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700;">{{ t.usesTitle }}</h2>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <sc-for list="{{ uses }}" as="u" hint-placeholder-count="5">
+        <div data-reveal style="padding: 28px 26px; border-radius: 16px; background: #141417; border: 1px solid rgba(245,245,247,.07); display: flex; flex-direction: column; gap: 8px; transition: border-color .3s, transform .35s cubic-bezier(0.16,1,0.3,1), box-shadow .35s;" style-hover="border-color: rgba(139,92,246,.45); transform: translateY(-3px); box-shadow: 0 12px 36px rgba(139,92,246,.14);">
+          <div style="font-size: 17px; font-weight: 600;">{{ u.area }}</div>
+          <div style="font-size: 14.5px; line-height: 1.6; color: #A1A1AA;">{{ u.items }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ AGENTS IN THIS CATEGORY ============ -->
+  <section style="background: #111113; border-top: 1px solid rgba(245,245,247,.06); border-bottom: 1px solid rgba(245,245,247,.06); margin-top: 112px;">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px;">
+      <div data-reveal style="display: flex; align-items: center; gap: 14px; margin-bottom: 16px;"><div style="width: 40px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #8B5CF6, #6366F1);"></div><span style="font-size: 12px; font-weight: 600; letter-spacing: .28em; color: #8B5CF6; text-transform: uppercase;">{{ t.agentsEyebrow }}</span></div>
+      <h2 data-reveal style="margin: 0 0 40px; font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spacing: -0.025em; font-weight: 700;">{{ t.agentsTitle }}</h2>
+      <div style="display: flex; flex-direction: column; gap: 32px;">
+        <sc-for list="{{ agentGroups }}" as="g" hint-placeholder-count="3">
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <div style="font-size: 12px; font-weight: 600; letter-spacing: .2em; color: #71717A; text-transform: uppercase;">{{ g.label }}</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <sc-for list="{{ g.items }}" as="ag" hint-placeholder-count="3">
+                <div data-reveal style="display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 999px; background: #141417; border: 1px solid rgba(245,245,247,.09); font-size: 14.5px; font-weight: 500; transition: border-color .3s, transform .3s, box-shadow .3s;" style-hover="border-color: rgba(139,92,246,.55); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(139,92,246,.16);">
+                  <div style="width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, #8B5CF6, #6366F1);"></div>
+                  {{ ag }}
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section style="max-width: 900px; margin: 0 auto; padding: 112px 32px 0;">
+    <h2 data-reveal style="margin: 0 0 40px; font-size: clamp(1.8rem, 3vw, 2.4rem); letter-spacing: -0.025em; font-weight: 700; text-align: center;">{{ t.faqTitle }}</h2>
+    <div style="display: flex; flex-direction: column; gap: 12px;">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="5">
+        <div data-reveal style="border-radius: 14px; background: #141417; border: 1px solid rgba(245,245,247,.07); overflow: hidden;">
+          <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; background: none; border: none; cursor: pointer; font-family: inherit; font-size: 16px; font-weight: 600; color: #F5F5F7; text-align: left;">
+            {{ f.q }}
+            <span style="font-size: 18px; color: #8B5CF6; transition: transform .3s; transform: {{ f.chevron }};">＋</span>
+          </button>
+          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 0 24px 22px; font-size: 15px; line-height: 1.65; color: #A1A1AA;">{{ f.a }}</div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ CTA BAND ============ -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px;">
+    <div data-reveal style="border-radius: 28px; position: relative; overflow: hidden; background: linear-gradient(135deg, #8B5CF6, #6366F1); padding: 72px 48px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px;">
+      <div style="position: absolute; inset: 0; background: radial-gradient(70% 90% at 50% 110%, rgba(10,10,11,.35), transparent 70%);"></div>
+      <div style="position: absolute; top: -30%; left: -10%; width: 55%; height: 90%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.16), transparent 65%); filter: blur(30px); animation: mkBlob 11s ease-in-out infinite; pointer-events: none;"></div>
+      <div style="position: absolute; bottom: -35%; right: -8%; width: 50%; height: 85%; border-radius: 50%; background: radial-gradient(circle, rgba(10,10,11,.3), transparent 65%); filter: blur(34px); animation: mkBlob 13s ease-in-out infinite reverse; pointer-events: none;"></div>
+      <h2 style="position: relative; margin: 0; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -0.025em; font-weight: 700; color: #fff; max-width: 24ch;">{{ t.ctaTitle }}</h2>
+      <p style="position: relative; margin: 0; font-size: 16.5px; line-height: 1.6; color: rgba(255,255,255,.85); max-width: 52ch;">{{ t.ctaSub }}</p>
+      <a href="Meka AI - Contact.dc.html" style="position: relative; margin-top: 8px; display: inline-flex; align-items: center; height: 52px; padding: 0 32px; border-radius: 12px; background: #0A0A0B; color: #F5F5F7; font-size: 15.5px; font-weight: 600; text-decoration: none;" style-hover="transform: translateY(-1px); box-shadow: 0 12px 32px rgba(0,0,0,.4);">{{ t.bookCall }}</a>
+    </div>
+  </section>
+
+  <!-- ============ CROSS-LINKS ============ -->
+  <section style="max-width: 1240px; margin: 0 auto; padding: 0 32px 112px;">
+    <div style="font-size: 12px; font-weight: 600; letter-spacing: .24em; color: #71717A; text-transform: uppercase; margin-bottom: 20px;">{{ t.moreServices }}</div>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <sc-for list="{{ crossLinks }}" as="cl" hint-placeholder-count="3">
+        <a href="{{ cl.href }}" style="padding: 24px 26px; border-radius: 16px; background: #141417; border: 1px solid rgba(245,245,247,.07); text-decoration: none; color: #F5F5F7; display: flex; flex-direction: column; gap: 6px; transition: border-color .3s, transform .3s;" style-hover="border-color: rgba(139,92,246,.4); transform: translateY(-2px);">
+          <div style="font-size: 16.5px; font-weight: 600;">{{ cl.title }}</div>
+          <div style="font-size: 13.5px; color: #8B5CF6; font-weight: 600;">{{ t.explore }} →</div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer style="border-top: 1px solid rgba(245,245,247,.07);">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 34px; display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+        <a href="Meka AI - Home.dc.html"><img src="assets/meka-ai-horizontal-negativo.svg" alt="Meka AI" width="112" height="29" style="display: block; height: 28px; width: auto;"></a>
+        <div style="display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 14px; font-weight: 500;">
+        <a href="Meka AI - Home.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fHome }}</a>
+        <a href="Meka AI - Work.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fWork }}</a>
+        <a href="Meka AI - About.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fAbout }}</a>
+        <a href="Meka AI - Insights.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Insights</a>
+        <a href="Meka AI - Contact.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">{{ t.fContact }}</a>
+        <a href="Meka AI - Legal.dc.html" style="color: #A1A1AA; text-decoration: none;" style-hover="color: #F5F5F7;">Legal</a>
+      </div>
+      </div>
+      <div style="font-size: 13px; color: #52525B;">{{ t.copyright }}</div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = {
+    lang: (() => { try { return localStorage.getItem('meka-lang') || 'en'; } catch (e) { return 'en'; } })(),
+    openFaq: null
+  };
+
+  static I18N = {
+    en: {
+      backHome: '← Home', fHome: 'Home', fWork: 'Work', fAbout: 'About', fContact: 'Contact', bookCall: 'Book a Call', seeHow: 'See how it works',
+      eyebrow: 'Process Automation',
+      h1a: 'Automate the work that\u2019s ', h1b: 'slowing your business down.',
+      sub: 'We map, re-engineer, and automate your most inefficient operations end-to-end — so your team stops doing repetitive work and your critical processes run faster, cheaper, and error-free.',
+      whatTitle: 'Deep automation of your core operations.',
+      whatBody: 'Most companies don\u2019t have a technology problem — they have a process problem. Manual handoffs, copy-paste between tools, and repetitive tasks quietly drain hours and budget every week. Meka AI identifies those bottlenecks, redesigns the workflow, and builds automation that connects your existing tools into one reliable, end-to-end system. No rip-and-replace. Just processes that run themselves.',
+      deliverEyebrow: 'What we deliver',
+      deliverables: ['Process mapping & re-engineering', 'End-to-end tool integration', 'Custom automation builds', 'Monitoring & guardrails', 'Documentation & handoff'],
+      howEyebrow: 'How it works', howTitle: 'From audit to impact.',
+      how: [
+        { n: '01', title: 'Audit', body: 'We shadow the process and quantify time and cost.' },
+        { n: '02', title: 'Design', body: 'We re-engineer the workflow and define ROI targets.' },
+        { n: '03', title: 'Build & integrate', body: 'We develop and connect to your stack, safely.' },
+        { n: '04', title: 'Deploy & optimize', body: 'We ship with monitoring, measure, and scale.' }
+      ],
+      usesEyebrow: 'Use cases', usesTitle: 'Where it pays off.',
+      uses: [
+        { area: 'Operations', items: 'Order processing, data entry, reporting' },
+        { area: 'Finance', items: 'Invoicing, reconciliation, approvals' },
+        { area: 'Sales / CRM', items: 'Lead routing, follow-ups, proposals' },
+        { area: 'Support', items: 'Ticket triage, first-response' },
+        { area: 'HR / Admin', items: 'Onboarding, documents, scheduling' }
+      ],
+      agentsEyebrow: 'Ready-to-deploy', agentsTitle: 'Agents we deploy in this category.',
+      faqTitle: 'Frequently asked questions',
+      faqs: [
+        { q: 'How long does it take?', a: 'Most automation projects ship in 1–8 weeks depending on process complexity and the number of tools involved.' },
+        { q: 'Do we have to change our tools?', a: 'No. We integrate with the stack you already run — CRM, ERP, spreadsheets, email. No rip-and-replace.' },
+        { q: 'Is it safe and reliable?', a: 'Every build ships with monitoring, guardrails, and human-in-the-loop checkpoints on sensitive steps.' },
+        { q: 'What if the process changes later?', a: 'Everything is documented and maintainable — we hand off cleanly or maintain it for you.' },
+        { q: 'How do we start?', a: 'Book a free 30-minute call. We\u2019ll pick one high-ROI process together.' }
+      ],
+      ctaTitle: 'Ready to automate your first process?',
+      ctaSub: 'Book a free 30-minute call. We\u2019ll find one high-ROI process to automate first.',
+      moreServices: 'More services', explore: 'Explore',
+      copyright: '© 2026 Meka AI · Colombia — Serving clients worldwide.'
+    },
+    es: {
+      backHome: '← Inicio', fHome: 'Inicio', fWork: 'Casos', fAbout: 'Nosotros', fContact: 'Contacto', bookCall: 'Agenda una llamada', seeHow: 'Cómo funciona',
+      eyebrow: 'Automatización de procesos',
+      h1a: 'Automatiza el trabajo que está ', h1b: 'frenando tu negocio.',
+      sub: 'Mapeamos, rediseñamos y automatizamos tus operaciones más ineficientes de punta a punta — para que tu equipo deje el trabajo repetitivo y tus procesos críticos corran más rápido, más barato y sin errores.',
+      whatTitle: 'Automatización profunda de tus operaciones core.',
+      whatBody: 'La mayoría de las empresas no tienen un problema de tecnología — tienen un problema de procesos. Los traspasos manuales, el copiar-y-pegar entre herramientas y las tareas repetitivas drenan horas y presupuesto cada semana. Meka AI identifica esos cuellos de botella, rediseña el flujo y construye automatización que conecta tus herramientas actuales en un sistema confiable de punta a punta. Sin arrancar nada de raíz. Solo procesos que se ejecutan solos.',
+      deliverEyebrow: 'Qué entregamos',
+      deliverables: ['Mapeo y rediseño de procesos', 'Integración de herramientas end-to-end', 'Automatizaciones a la medida', 'Monitoreo y guardrails', 'Documentación y handoff'],
+      howEyebrow: 'Cómo funciona', howTitle: 'Del audit al impacto.',
+      how: [
+        { n: '01', title: 'Audit', body: 'Observamos el proceso y cuantificamos tiempo y costo.' },
+        { n: '02', title: 'Diseño', body: 'Rediseñamos el flujo y definimos metas de ROI.' },
+        { n: '03', title: 'Build e integración', body: 'Desarrollamos y conectamos con tu stack, de forma segura.' },
+        { n: '04', title: 'Deploy y optimización', body: 'Lanzamos con monitoreo, medimos y escalamos.' }
+      ],
+      usesEyebrow: 'Casos de uso', usesTitle: 'Dónde rinde.',
+      uses: [
+        { area: 'Operaciones', items: 'Procesamiento de órdenes, entrada de datos, reportes' },
+        { area: 'Finanzas', items: 'Facturación, conciliación, aprobaciones' },
+        { area: 'Ventas / CRM', items: 'Ruteo de leads, seguimientos, propuestas' },
+        { area: 'Soporte', items: 'Triaje de tickets, primera respuesta' },
+        { area: 'RR.HH. / Admin', items: 'Onboarding, documentos, agendamiento' }
+      ],
+      agentsEyebrow: 'Listos para desplegar', agentsTitle: 'Agentes que desplegamos en esta categoría.',
+      faqTitle: 'Preguntas frecuentes',
+      faqs: [
+        { q: '¿Cuánto tarda?', a: 'La mayoría de los proyectos se entregan en 1–8 semanas según la complejidad del proceso y las herramientas involucradas.' },
+        { q: '¿Tenemos que cambiar nuestras herramientas?', a: 'No. Nos integramos con el stack que ya usas — CRM, ERP, hojas de cálculo, email. Nada se arranca de raíz.' },
+        { q: '¿Es seguro y confiable?', a: 'Cada build incluye monitoreo, guardrails y puntos de aprobación humana en los pasos sensibles.' },
+        { q: '¿Y si el proceso cambia después?', a: 'Todo queda documentado y mantenible — hacemos handoff limpio o lo mantenemos por ti.' },
+        { q: '¿Cómo empezamos?', a: 'Agenda una llamada gratuita de 30 minutos. Elegimos juntos un proceso de alto ROI.' }
+      ],
+      ctaTitle: '¿Listo para automatizar tu primer proceso?',
+      ctaSub: 'Agenda una llamada gratuita de 30 minutos. Encontraremos un proceso de alto ROI para automatizar primero.',
+      moreServices: 'Más servicios', explore: 'Explorar',
+      copyright: '© 2026 Meka AI · Colombia — Clientes en todo el mundo.'
+    }
+  };
+
+  static AGENT_GROUPS = {
+    en: [
+      { label: 'Social media content', items: ['AI Viral Video Generation Agent', 'Automatic Viral POV Video Creator', 'YouTube Scriptwriter Agent', 'Automatic LinkedIn Manager Agent'] },
+      { label: 'Marketing & back-office', items: ['Automatic Newsletter Agent', 'E-Mail Scraping + Icebreaker Agent', 'Accounting Manager Agent'] },
+      { label: 'Web', items: ['SEO Expert Blog Agent', 'SEO Expert Blog Agent (Google Trends)'] }
+    ],
+    es: [
+      { label: 'Contenido en redes sociales', items: ['Agente de Generación de Vídeos Virales con IA', 'Creador de Vídeos Automático POV Virales', 'Agente Guionista Youtube', 'Agente LinkedIn Manager Automático'] },
+      { label: 'Marketing y back-office', items: ['Agente NewsLetter Automático', 'Agente E-Mail Scraping + Icebreaker', 'Agente Gestor Contabilidad'] },
+      { label: 'Web', items: ['Agente Blog SEO Expert', 'Agente Blog SEO Experto (Google Trends)'] }
+    ]
+  };
+
+  setLang(lang) {
+    try { localStorage.setItem('meka-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    this.setState({ lang });
+  }
+
+  componentDidMount() {
+    document.documentElement.lang = this.state.lang;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const els = document.querySelectorAll('[data-reveal]');
+    if (!reduced) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      els.forEach((el, i) => {
+        el.style.opacity = '0'; el.style.transform = 'translateY(22px)';
+        el.style.transition = 'opacity .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's, transform .7s cubic-bezier(0.16,1,0.3,1) ' + (i % 4) * 0.08 + 's';
+        io.observe(el);
+      });
+      this._io = io;
+    }
+    this.setupCanvas(reduced);
+    if (!reduced) this.setupScrollFx();
+  }
+
+  setupScrollFx() {
+    const para = document.querySelector('[data-parallax]');
+    const line = document.querySelector('[data-progress-line]');
+    const how = document.getElementById('how');
+    const onScroll = () => {
+      if (para) {
+        const r = para.getBoundingClientRect();
+        const c = (r.top + r.height / 2 - innerHeight / 2) / innerHeight;
+        para.style.transform = 'translateY(' + (c * -26).toFixed(1) + 'px)';
+      }
+      if (line && how) {
+        const r = how.getBoundingClientRect();
+        const p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (r.height * .9)));
+        line.style.transform = 'scaleX(' + p.toFixed(3) + ')';
+      }
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    this._onScroll = onScroll;
+  }
+
+  setupCanvas(reduced) {
+    const cv = document.querySelector('[data-svc-canvas]');
+    if (!cv) return;
+    const ctx = cv.getContext('2d');
+    const resize = () => { cv.width = cv.offsetWidth; cv.height = cv.offsetHeight; };
+    resize();
+    window.addEventListener('resize', resize);
+    this._resize = resize;
+    const V = '#8B5CF6', I = '#6366F1';
+    const draw = (tm) => {
+      const w = cv.width, h = cv.height;
+      ctx.clearRect(0, 0, w, h);
+      const t = reduced ? 0 : tm / 1000;
+      // flowing pipelines with moving pulses (automation motif)
+      const lanes = [.3, .5, .7];
+      lanes.forEach((fy, li) => {
+        const y = fy * h;
+        ctx.strokeStyle = 'rgba(139,92,246,.28)';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let x = -10; x <= w + 10; x += 8) {
+          const yy = y + Math.sin(x / 90 + li * 2 + t * .6) * 10;
+          x === -10 ? ctx.moveTo(x, yy) : ctx.lineTo(x, yy);
+        }
+        ctx.stroke();
+        // nodes
+        [.22, .55, .85].forEach((fx, k) => {
+          const x = fx * w;
+          const yy = y + Math.sin(x / 90 + li * 2 + t * .6) * 10;
+          ctx.save();
+          ctx.fillStyle = (li + k) % 2 ? I : V;
+          ctx.shadowColor = V; ctx.shadowBlur = 14;
+          ctx.beginPath(); ctx.arc(x, yy, 5.5, 0, 7); ctx.fill();
+          ctx.restore();
+        });
+        // moving pulse
+        const px = ((t * .12 + li * .33) % 1) * (w + 60) - 30;
+        const py = y + Math.sin(px / 90 + li * 2 + t * .6) * 10;
+        ctx.save();
+        ctx.fillStyle = '#fff'; ctx.shadowColor = I; ctx.shadowBlur = 20;
+        ctx.beginPath(); ctx.arc(px, py, 3.5, 0, 7); ctx.fill();
+        ctx.restore();
+      });
+      // vertical connectors
+      ctx.strokeStyle = 'rgba(99,102,241,.18)'; ctx.lineWidth = 1.5;
+      [.22, .55, .85].forEach((fx) => {
+        ctx.beginPath(); ctx.moveTo(fx * w, .3 * h); ctx.lineTo(fx * w, .7 * h); ctx.stroke();
+      });
+      if (!reduced) this._raf = requestAnimationFrame(draw);
+    };
+    draw(0);
+  }
+
+  componentWillUnmount() {
+    if (this._io) this._io.disconnect();
+    if (this._raf) cancelAnimationFrame(this._raf);
+    if (this._resize) window.removeEventListener('resize', this._resize);
+    if (this._onScroll) {
+      window.removeEventListener('scroll', this._onScroll);
+      window.removeEventListener('resize', this._onScroll);
+    }
+  }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = Component.I18N[lang] || Component.I18N.en;
+    const en = lang === 'en';
+    const groups = Component.AGENT_GROUPS[lang] || Component.AGENT_GROUPS.en;
+    return {
+      t,
+      deliverables: t.deliverables,
+      how: t.how,
+      uses: t.uses,
+      agentGroups: groups,
+      faqs: t.faqs.map((f, i) => ({
+        q: f.q, a: f.a,
+        open: this.state.openFaq === i,
+        chevron: this.state.openFaq === i ? 'rotate(45deg)' : 'rotate(0deg)',
+        toggle: () => this.setState((s) => ({ openFaq: s.openFaq === i ? null : i }))
+      })),
+      crossLinks: [
+        { title: en ? 'AI Agents & Chatbots' : 'Agentes de IA y chatbots', href: 'Meka AI - Service - AI Agents.dc.html' },
+        { title: en ? 'AI Systems Integration' : 'Integración de sistemas con IA', href: 'Meka AI - Service - Systems Integration.dc.html' },
+        { title: en ? 'AI Strategy & Consulting' : 'Estrategia y consultoría de IA', href: 'Meka AI - Service - Strategy Consulting.dc.html' }
+      ],
+      setEn: () => this.setLang('en'),
+      setEs: () => this.setLang('es'),
+      enBg: en ? 'linear-gradient(135deg, #8B5CF6, #6366F1)' : 'transparent',
+      esBg: en ? 'transparent' : 'linear-gradient(135deg, #8B5CF6, #6366F1)',
+      enColor: en ? '#fff' : '#A1A1AA',
+      esColor: en ? '#A1A1AA' : '#fff'
+    };
+  }
+}
+</script>
+</body>
+</html>
